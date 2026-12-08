@@ -5,7 +5,7 @@
     <link>https://blog.yijialog.org/</link>
     <description>Physics, mathematics and philosophy notes.</description>
     <atom:link href="https://blog.yijialog.org/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 08 Dec 2026 21:12:28 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 21:18:08 +0000</lastBuildDate>
     <generator>org-publish</generator>
     <item>
       <title>Mathematics or mathematical skills?</title>
@@ -15,16 +15,16 @@
       <dc:creator>Yijia Zhao</dc:creator>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
       <description>An integral from Daily Integral got me thinking about what makes a good mathematics problem.</description>
-      <content:encoded><![CDATA[<div id="outline-container-org2a6e509" class="outline-2">
-<h2 id="org2a6e509"><span class="section-number-2">1.</span> Introduction</h2>
+      <content:encoded><![CDATA[<div id="outline-container-org823ff15" class="outline-2">
+<h2 id="org823ff15"><span class="section-number-2">1.</span> Introduction</h2>
 <div class="outline-text-2" id="text-1">
 <div class="math-prose"><p>
 Today I came across an integral on <a href="https://dailyintegral.com/">Daily Integral</a> that got me thinking about what makes a good mathematics problem. I'll say a little more about the site at the end. Here is the problem.
 </p>
 
 </div>
-<section class="math-env math-proposition" id="org7764651" aria-labelledby="org7764651-heading">
-<div class="math-heading" id="org7764651-heading">Proposition 1</div>
+<section class="math-env math-proposition" id="org61dcd46" aria-labelledby="org61dcd46-heading">
+<div class="math-heading" id="org61dcd46-heading">Proposition 1</div>
 <p>
 Evaluate
 </p>
@@ -38,8 +38,8 @@ I=\int_0^\infty \frac{1}{x^8+8x^6+20x^4+16x^2+3}\,\mathrm{d}x.
 
 </div>
 </div>
-<div id="outline-container-orge6f2841" class="outline-2">
-<h2 id="orge6f2841"><span class="section-number-2">2.</span> How I Solved It</h2>
+<div id="outline-container-org3e846cb" class="outline-2">
+<h2 id="org3e846cb"><span class="section-number-2">2.</span> How I Solved It</h2>
 <div class="outline-text-2" id="text-2">
 <div class="math-prose"><p>
 I read the denominator as a polynomial in <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">t=x^2</annotation></semantics></math>. The first root I spotted was <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>=</mo><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">t=-1</annotation></semantics></math>, since <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><mn>8</mn><mo>+</mo><mn>20</mn><mo>−</mo><mn>16</mn><mo>+</mo><mn>3</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">1-8+20-16+3=0</annotation></semantics></math>. The leading coefficient was <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn></mrow><annotation encoding="application/x-tex">1</annotation></semantics></math> and the constant term was <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn></mrow><annotation encoding="application/x-tex">3</annotation></semantics></math>, so I tried <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>=</mo><mo>−</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">t=-3</annotation></semantics></math> next. Sure enough, <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>81</mn><mo>−</mo><mn>216</mn><mo>+</mo><mn>180</mn><mo>−</mo><mn>48</mn><mo>+</mo><mn>3</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">81-216+180-48+3=0</annotation></semantics></math>. Long division by <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">(</mo><mi>t</mi><mo>+</mo><mn>1</mn><mo stretchy="false">)</mo><mo stretchy="false">(</mo><mi>t</mi><mo>+</mo><mn>3</mn><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(t+1)(t+3)</annotation></semantics></math> gave the quotient <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>t</mi><mn>2</mn></msup><mo>+</mo><mn>4</mn><mi>t</mi><mo>+</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">t^2+4t+1</annotation></semantics></math>, so I had
@@ -112,8 +112,8 @@ I=\frac{\pi}{8}\left(\frac{2}{\sqrt6}+\frac{1}{\sqrt3}-1\right).
 </div>
 </div>
 </div>
-<div id="outline-container-org6b1d058" class="outline-2">
-<h2 id="org6b1d058"><span class="section-number-2">3.</span> The First Step</h2>
+<div id="outline-container-orge27614c" class="outline-2">
+<h2 id="orge27614c"><span class="section-number-2">3.</span> The First Step</h2>
 <div class="outline-text-2" id="text-3">
 <div class="math-prose"><p>
 The part I kept thinking about afterwards was the very first step. I still don't know if there's a better way to spot that factorization. I do have some idea where I picked up the habit of looking at the coefficients.
@@ -164,16 +164,16 @@ I suppose the question I'd ask myself is this. If I took this integral on as a l
 </div>
 </div>
 </div>
-<div id="outline-container-org49e7846" class="outline-2">
-<h2 id="org49e7846"><span class="section-number-2">4.</span> About Daily Integral</h2>
+<div id="outline-container-orgc6c1dc1" class="outline-2">
+<h2 id="orgc6c1dc1"><span class="section-number-2">4.</span> About Daily Integral</h2>
 <div class="outline-text-2" id="text-4">
 <div class="math-prose"><p>
 My feelings about the site are mixed. Here are problems from three days I picked more or less at random. The site rates all three <i>Hard</i>.
 </p>
 
 </div>
-<section class="math-env math-proposition" id="org6cbada9" aria-labelledby="org6cbada9-heading">
-<div class="math-heading" id="org6cbada9-heading">Proposition 2</div>
+<section class="math-env math-proposition" id="org46a527e" aria-labelledby="org46a527e-heading">
+<div class="math-heading" id="org46a527e-heading">Proposition 2</div>
 <p>
 Evaluate
 </p>
@@ -203,8 +203,8 @@ where the last equality is the trigamma reflection formula.
 </p>
 
 </div>
-<section class="math-env math-proposition" id="orgd04008b" aria-labelledby="orgd04008b-heading">
-<div class="math-heading" id="orgd04008b-heading">Proposition 3</div>
+<section class="math-env math-proposition" id="orga646123" aria-labelledby="orga646123-heading">
+<div class="math-heading" id="orga646123-heading">Proposition 3</div>
 <p>
 Evaluate
 </p>
@@ -217,8 +217,8 @@ I_2=\int_{-\infty}^{\infty}
 </p>
 </section>
 
-<section class="math-env math-proof" id="org71c702c" aria-labelledby="org71c702c-heading">
-<div class="math-heading" id="org71c702c-heading">Proof.</div>
+<section class="math-env math-proof" id="orgafb2d92" aria-labelledby="orgafb2d92-heading">
+<div class="math-heading" id="orgafb2d92-heading">Proof.</div>
 <p>
 I started by replacing <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>π</mi><mi mathvariant="normal">/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">\pi/2</annotation></semantics></math> with a parameter <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a&gt;0</annotation></semantics></math> and calling the resulting integral <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>J</mi><mo stretchy="false">(</mo><mi>a</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">J(a)</annotation></semantics></math>. The Laplace transform of <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>cos</mi><mo>⁡</mo><mo stretchy="false">(</mo><mi>x</mi><mi>t</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\cos(xt)</annotation></semantics></math> gives
 </p>
@@ -300,8 +300,8 @@ Maybe I took the long way round. Maybe this integral has a familiar form and I j
 </p>
 
 </div>
-<section class="math-env math-proposition" id="org7561e1c" aria-labelledby="org7561e1c-heading">
-<div class="math-heading" id="org7561e1c-heading">Proposition 4</div>
+<section class="math-env math-proposition" id="org1e1f527" aria-labelledby="org1e1f527-heading">
+<div class="math-heading" id="org1e1f527-heading">Proposition 4</div>
 <p>
 Evaluate
 </p>
@@ -334,16 +334,16 @@ There are plenty of good problems on Daily Integral. My trouble with the ratings
       <dc:creator>Yijia Zhao</dc:creator>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
       <description>I can follow a proof and still wonder how anyone thought of the first step. Repeated integration by parts and Lagrange&apos;s theorem are two places where I&apos;d have liked my textbook to start a little earlier.</description>
-      <content:encoded><![CDATA[<div id="outline-container-orgb32c20f" class="outline-2">
-<h2 id="orgb32c20f"><span class="section-number-2">1.</span> Introduction</h2>
+      <content:encoded><![CDATA[<div id="outline-container-org264937f" class="outline-2">
+<h2 id="org264937f"><span class="section-number-2">1.</span> Introduction</h2>
 <div class="outline-text-2" id="text-1">
 <div class="math-prose"><p>
 I remember a particular style of proof doing the rounds on Zhihu, the Chinese equivalent of Quora. It went something like this.
 </p>
 
 </div>
-<section class="math-env math-proposition" id="org0a4d07d" aria-labelledby="org0a4d07d-heading">
-<div class="math-heading" id="org0a4d07d-heading">Proposition 1</div>
+<section class="math-env math-proposition" id="org7b6bda5" aria-labelledby="org7b6bda5-heading">
+<div class="math-heading" id="org7b6bda5-heading">Proposition 1</div>
 <p>
 <math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>e</mi><msup><mi>π</mi><mn>2</mn></msup><mo>&lt;</mo><mn>27.</mn></mrow><annotation encoding="application/x-tex">
 e\pi^2&lt;27.
@@ -351,8 +351,8 @@ e\pi^2&lt;27.
 </p>
 </section>
 
-<section class="math-env math-proof" id="orgd4eea5c" aria-labelledby="orgd4eea5c-heading">
-<div class="math-heading" id="orgd4eea5c-heading">Proof.</div>
+<section class="math-env math-proof" id="org05be97b" aria-labelledby="org05be97b-heading">
+<div class="math-heading" id="org05be97b-heading">Proof.</div>
 <p>
 We know that
 </p>
@@ -391,8 +391,8 @@ I can see the appeal of the method. Once those two integrals are on the page, I 
 </div>
 </div>
 </div>
-<div id="outline-container-orgda336de" class="outline-2">
-<h2 id="orgda336de"><span class="section-number-2">2.</span> Textbook Proofs</h2>
+<div id="outline-container-org76cb5c6" class="outline-2">
+<h2 id="org76cb5c6"><span class="section-number-2">2.</span> Textbook Proofs</h2>
 <div class="outline-text-2" id="text-2">
 <div class="math-prose"><p>
 Perhaps that example is a little extreme. Here are two examples of a kind I've often seen in textbooks. I'll leave the books unnamed. I suspect you've come across something similar.
@@ -400,11 +400,11 @@ Perhaps that example is a little extreme. Here are two examples of a kind I've o
 
 </div>
 </div>
-<div id="outline-container-orgf584b1e" class="outline-3">
-<h3 id="orgf584b1e"><span class="section-number-3">2.1.</span> Repeated Integration by Parts</h3>
+<div id="outline-container-orge51a24e" class="outline-3">
+<h3 id="orge51a24e"><span class="section-number-3">2.1.</span> Repeated Integration by Parts</h3>
 <div class="outline-text-3" id="text-2-1">
-<section class="math-env math-corollary" id="orgb740915" aria-labelledby="orgb740915-heading">
-<div class="math-heading" id="orgb740915-heading">Corollary 2 <span class="math-name">— Repeated integration by parts</span></div>
+<section class="math-env math-corollary" id="org3ac8ba5" aria-labelledby="org3ac8ba5-heading">
+<div class="math-heading" id="org3ac8ba5-heading">Corollary 2 <span class="math-name">— Repeated integration by parts</span></div>
 <p>
 Let <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>≥</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">n\geq 1</annotation></semantics></math> and let <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mo separator="true">,</mo><mi>g</mi><mo>∈</mo><msup><mi>C</mi><mi>n</mi></msup><mo stretchy="false">(</mo><mo stretchy="false">[</mo><mi>a</mi><mo separator="true">,</mo><mi>b</mi><mo stretchy="false">]</mo><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">f,g\in C^n([a,b])</annotation></semantics></math>. Then
 </p>
@@ -423,8 +423,8 @@ where <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><m
 </p>
 </section>
 
-<section class="math-env math-proof" id="org8191f66" aria-labelledby="org8191f66-heading">
-<div class="math-heading" id="org8191f66-heading">Proof.</div>
+<section class="math-env math-proof" id="org2f9b460" aria-labelledby="org2f9b460-heading">
+<div class="math-heading" id="org2f9b460-heading">Proof.</div>
 <p>
 The reader can easily prove this by induction.
 </p>
@@ -453,16 +453,16 @@ I'd also have welcomed a worked example. Take <math xmlns="http://www.w3.org/199
 </div>
 </div>
 </div>
-<div id="outline-container-orge2ec8c6" class="outline-3">
-<h3 id="orge2ec8c6"><span class="section-number-3">2.2.</span> Lagrange's Theorem</h3>
+<div id="outline-container-org3433fba" class="outline-3">
+<h3 id="org3433fba"><span class="section-number-3">2.2.</span> Lagrange's Theorem</h3>
 <div class="outline-text-3" id="text-2-2">
 <div class="math-prose"><p>
 Perhaps that comes down to how much space the author has. My next example gets closer to what bothers me. Here the book can give the whole proof and still leave me wondering about the very first line.
 </p>
 
 </div>
-<section class="math-env math-theorem" id="org8a02011" aria-labelledby="org8a02011-heading">
-<div class="math-heading" id="org8a02011-heading">Theorem 3 <span class="math-name">— Lagrange's theorem</span></div>
+<section class="math-env math-theorem" id="org41c3a89" aria-labelledby="org41c3a89-heading">
+<div class="math-heading" id="org41c3a89-heading">Theorem 3 <span class="math-name">— Lagrange's theorem</span></div>
 <p>
 Let <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi></mrow><annotation encoding="application/x-tex">H</annotation></semantics></math> be a subgroup of a finite group <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>G</mi></mrow><annotation encoding="application/x-tex">G</annotation></semantics></math>. Then <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">∣</mi><mi>H</mi><mi mathvariant="normal">∣</mi></mrow><annotation encoding="application/x-tex">|H|</annotation></semantics></math> divides <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">∣</mi><mi>G</mi><mi mathvariant="normal">∣</mi></mrow><annotation encoding="application/x-tex">|G|</annotation></semantics></math>.
 </p>
@@ -473,8 +473,8 @@ I've seen books start directly from the properties of cosets. Another common rou
 </p>
 
 </div>
-<section class="math-env math-proof" id="orgf8d6744" aria-labelledby="orgf8d6744-heading">
-<div class="math-heading" id="orgf8d6744-heading">Proof.</div>
+<section class="math-env math-proof" id="orgd233d0f" aria-labelledby="orgd233d0f-heading">
+<div class="math-heading" id="orgd233d0f-heading">Proof.</div>
 <ol class="org-ol">
 <li>For <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo separator="true">,</mo><mi>y</mi><mo>∈</mo><mi>G</mi></mrow><annotation encoding="application/x-tex">x,y\in G</annotation></semantics></math>, set <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>∼</mo><mi>y</mi></mrow><annotation encoding="application/x-tex">x\sim y</annotation></semantics></math> if and only if <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>x</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup><mi>y</mi><mo>∈</mo><mi>H</mi></mrow><annotation encoding="application/x-tex">x^{-1}y\in H</annotation></semantics></math>. This is an equivalence relation. Reflexivity follows from <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>x</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup><mi>x</mi><mo>=</mo><mi>e</mi><mo>∈</mo><mi>H</mi></mrow><annotation encoding="application/x-tex">x^{-1}x=e\in H</annotation></semantics></math>, symmetry from closure under inverses, and transitivity from <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">(</mo><msup><mi>x</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup><mi>y</mi><mo stretchy="false">)</mo><mo stretchy="false">(</mo><msup><mi>y</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup><mi>z</mi><mo stretchy="false">)</mo><mo>=</mo><msup><mi>x</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup><mi>z</mi></mrow><annotation encoding="application/x-tex">(x^{-1}y)(y^{-1}z)=x^{-1}z</annotation></semantics></math>.</li>
 <li>The class of <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi></mrow><annotation encoding="application/x-tex">x</annotation></semantics></math> is <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mi>H</mi><mo>=</mo><mo stretchy="false">{</mo><mi>x</mi><mi>h</mi><mo>:</mo><mi>h</mi><mo>∈</mo><mi>H</mi><mo stretchy="false">}</mo></mrow><annotation encoding="application/x-tex">xH=\{xh:h\in H\}</annotation></semantics></math>, the <i>left coset</i> of <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi></mrow><annotation encoding="application/x-tex">H</annotation></semantics></math> represented by <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi></mrow><annotation encoding="application/x-tex">x</annotation></semantics></math>. Indeed, <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>x</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup><mi>y</mi><mo>∈</mo><mi>H</mi></mrow><annotation encoding="application/x-tex">x^{-1}y\in H</annotation></semantics></math> precisely when <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mo>=</mo><mi>x</mi><mi>h</mi></mrow><annotation encoding="application/x-tex">y=xh</annotation></semantics></math> for some <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>∈</mo><mi>H</mi></mrow><annotation encoding="application/x-tex">h\in H</annotation></semantics></math>. Each coset has <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">∣</mi><mi>H</mi><mi mathvariant="normal">∣</mi></mrow><annotation encoding="application/x-tex">|H|</annotation></semantics></math> elements, since <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>↦</mo><mi>x</mi><mi>h</mi></mrow><annotation encoding="application/x-tex">h\mapsto xh</annotation></semantics></math> is a bijection from <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi></mrow><annotation encoding="application/x-tex">H</annotation></semantics></math> to <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mi>H</mi></mrow><annotation encoding="application/x-tex">xH</annotation></semantics></math>.</li>
@@ -490,8 +490,8 @@ The first time I saw this, I was already puzzled by <math xmlns="http://www.w3.o
 </div>
 </div>
 </div>
-<div id="outline-container-org2ee4b17" class="outline-3">
-<h3 id="org2ee4b17"><span class="section-number-3">2.3.</span> How I Would Like to Meet a Coset</h3>
+<div id="outline-container-orga39e3b4" class="outline-3">
+<h3 id="orga39e3b4"><span class="section-number-3">2.3.</span> How I Would Like to Meet a Coset</h3>
 <div class="outline-text-3" id="text-2-3">
 <div class="math-prose"><p>
 If I were learning this on my own, I'd have liked the book to start a little earlier. Give me a finite group <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>G</mi></mrow><annotation encoding="application/x-tex">G</annotation></semantics></math> and a subgroup <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi></mrow><annotation encoding="application/x-tex">H</annotation></semantics></math>, and ask me a question. What can I say about <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">∣</mi><mi>G</mi><mi mathvariant="normal">∣</mi></mrow><annotation encoding="application/x-tex">|G|</annotation></semantics></math> if I know <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">∣</mi><mi>H</mi><mi mathvariant="normal">∣</mi></mrow><annotation encoding="application/x-tex">|H|</annotation></semantics></math>? Certainly <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">∣</mi><mi>H</mi><mi mathvariant="normal">∣</mi><mo>≤</mo><mi mathvariant="normal">∣</mi><mi>G</mi><mi mathvariant="normal">∣</mi></mrow><annotation encoding="application/x-tex">|H|\leq |G|</annotation></semantics></math>, since <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi></mrow><annotation encoding="application/x-tex">H</annotation></semantics></math> is a subset of <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>G</mi></mrow><annotation encoding="application/x-tex">G</annotation></semantics></math>. Does the fact that it's a <i>subgroup</i> tell me anything more?
@@ -557,8 +557,8 @@ Now I have a reason to expect a divisibility theorem. I can also see where the t
 </p>
 
 </div>
-<section class="math-env math-theorem" id="orgbc58ef3" aria-labelledby="orgbc58ef3-heading">
-<div class="math-heading" id="orgbc58ef3-heading">Theorem 4 <span class="math-name">— Lagrange's theorem</span></div>
+<section class="math-env math-theorem" id="org60e79d1" aria-labelledby="org60e79d1-heading">
+<div class="math-heading" id="org60e79d1-heading">Theorem 4 <span class="math-name">— Lagrange's theorem</span></div>
 <p>
 Let <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi></mrow><annotation encoding="application/x-tex">H</annotation></semantics></math> be a subgroup of a finite group <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>G</mi></mrow><annotation encoding="application/x-tex">G</annotation></semantics></math>. If <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">[</mo><mi>G</mi><mo>:</mo><mi>H</mi><mo stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">[G:H]</annotation></semantics></math> denotes the number of distinct left cosets of <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi></mrow><annotation encoding="application/x-tex">H</annotation></semantics></math> in <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>G</mi></mrow><annotation encoding="application/x-tex">G</annotation></semantics></math>, then
 </p>
@@ -574,8 +574,8 @@ In particular, <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow
 </p>
 </section>
 
-<section class="math-env math-proof" id="orgeadeb96" aria-labelledby="orgeadeb96-heading">
-<div class="math-heading" id="orgeadeb96-heading">Proof.</div>
+<section class="math-env math-proof" id="org736ad08" aria-labelledby="org736ad08-heading">
+<div class="math-heading" id="org736ad08-heading">Proof.</div>
 <p>
 Every <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>∈</mo><mi>G</mi></mrow><annotation encoding="application/x-tex">x\in G</annotation></semantics></math> belongs to <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mi>H</mi></mrow><annotation encoding="application/x-tex">xH</annotation></semantics></math> because <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>e</mi><mo>∈</mo><mi>H</mi></mrow><annotation encoding="application/x-tex">e\in H</annotation></semantics></math>, so the left cosets cover <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>G</mi></mrow><annotation encoding="application/x-tex">G</annotation></semantics></math>. Suppose <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mi>H</mi></mrow><annotation encoding="application/x-tex">xH</annotation></semantics></math> and <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mi>H</mi></mrow><annotation encoding="application/x-tex">yH</annotation></semantics></math> intersect. Then <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><msub><mi>h</mi><mn>1</mn></msub><mo>=</mo><mi>y</mi><msub><mi>h</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">xh_1=yh_2</annotation></semantics></math> for some <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>h</mi><mn>1</mn></msub><mo separator="true">,</mo><msub><mi>h</mi><mn>2</mn></msub><mo>∈</mo><mi>H</mi></mrow><annotation encoding="application/x-tex">h_1,h_2\in H</annotation></semantics></math>, and hence <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>=</mo><mi>y</mi><mi>h</mi></mrow><annotation encoding="application/x-tex">x=yh</annotation></semantics></math> with <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>=</mo><msub><mi>h</mi><mn>2</mn></msub><msubsup><mi>h</mi><mn>1</mn><mrow><mo>−</mo><mn>1</mn></mrow></msubsup><mo>∈</mo><mi>H</mi></mrow><annotation encoding="application/x-tex">h=h_2h_1^{-1}\in H</annotation></semantics></math>. Since multiplication by <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi></mrow><annotation encoding="application/x-tex">h</annotation></semantics></math> maps <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi></mrow><annotation encoding="application/x-tex">H</annotation></semantics></math> bijectively onto itself, <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mi>H</mi><mo>=</mo><mi>H</mi></mrow><annotation encoding="application/x-tex">hH=H</annotation></semantics></math>. Thus <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mi>H</mi><mo>=</mo><mi>y</mi><mi>h</mi><mi>H</mi><mo>=</mo><mi>y</mi><mi>H</mi></mrow><annotation encoding="application/x-tex">xH=yhH=yH</annotation></semantics></math>. It follows that the distinct left cosets partition <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>G</mi></mrow><annotation encoding="application/x-tex">G</annotation></semantics></math>.
 </p>
@@ -594,8 +594,8 @@ This is a personal preference, and I'm still fairly new to group theory. But if 
 </div>
 </div>
 </div>
-<div id="outline-container-org5a00931" class="outline-2">
-<h2 id="org5a00931"><span class="section-number-2">3.</span> My View</h2>
+<div id="outline-container-org74fee4d" class="outline-2">
+<h2 id="org74fee4d"><span class="section-number-2">3.</span> My View</h2>
 <div class="outline-text-2" id="text-3">
 <div class="math-prose"><p>
 I'm uneasy with the phrase “defensive proof”. I've heard people use it for textbook proofs they think are rigorous for the sake of rigour. Some go so far as to suggest that the author wanted to make it hard to learn the subject on your own. I wouldn't read that much into a missing explanation. Some textbooks serve much the same purpose as lecture notes. A student who heard the lecturer ask where the cosets came from may be quite glad of a short proof to look back at a month later. I happen to want more from the book when I'm sitting there with it on my own.
@@ -628,8 +628,8 @@ In any case, I don't feel obliged to train myself to learn from one particular t
       <dc:creator>Yijia Zhao</dc:creator>
       <pubDate>Sat, 07 Nov 2026 00:00:00 +0000</pubDate>
       <description>This bug is ridiculous. I tried to type “Dedekind” and got an unsolicited lesson in set theory.</description>
-      <content:encoded><![CDATA[<div id="outline-container-org988eac0" class="outline-2">
-<h2 id="org988eac0"><span class="section-number-2">1.</span> What Happened</h2>
+      <content:encoded><![CDATA[<div id="outline-container-orgfda8c60" class="outline-2">
+<h2 id="orgfda8c60"><span class="section-number-2">1.</span> What Happened</h2>
 <div class="outline-text-2" id="text-1">
 <p>
 Chinese is my first language, but I write a lot in both Chinese and English. When I need an English word in the middle of a Chinese sentence, I usually can't be bothered to switch input methods. Most of the time this works just fine. Sometimes the Chinese input method even catches a spelling mistake for me.
@@ -640,7 +640,7 @@ Lately I've been studying set theory, which means I keep typing the name “Dede
 </p>
 
 
-<div id="org16cd568" class="figure">
+<div id="orgeae08f0" class="figure">
 <p><img src="Dedekind-input-bug.gif" alt="Recording of the macOS Chinese input method: typing Dedekin makes the text and candidate window disappear; the final d brings them back." />
 </p>
 </div>
@@ -654,8 +654,8 @@ I tried it again with a lowercase initial <code>d</code>. I could type <code>ded
 </p>
 </div>
 </div>
-<div id="outline-container-orge432b5d" class="outline-2">
-<h2 id="orge432b5d"><span class="section-number-2">2.</span> A Generalization</h2>
+<div id="outline-container-orgb40ee6e" class="outline-2">
+<h2 id="orgb40ee6e"><span class="section-number-2">2.</span> A Generalization</h2>
 <div class="outline-text-2" id="text-2">
 <p>
 My first suspicion was that Apple had done this on Cantor's orders. On reflection, I think I understand Apple's predicament. How else was it supposed to help me revise Dedekind cuts?
@@ -684,16 +684,16 @@ P.S. I have already reported the bug through Apple's macOS feedback form.
       <dc:creator>Yijia Zhao</dc:creator>
       <pubDate>Tue, 20 Oct 2026 00:00:00 +0100</pubDate>
       <description>A practical guide to using Laplace transforms to evaluate improper integrals and solve initial-value problems. Transform formulas and worked examples explain how to choose a method and justify its use.</description>
-      <content:encoded><![CDATA[<div id="outline-container-org1a22eda" class="outline-2">
-<h2 id="org1a22eda"><span class="section-number-2">1.</span> Foundations</h2>
+      <content:encoded><![CDATA[<div id="outline-container-orgde6850e" class="outline-2">
+<h2 id="orgde6850e"><span class="section-number-2">1.</span> Foundations</h2>
 <div class="outline-text-2" id="text-1">
 <div class="math-prose"><p>
 Let us begin with the definition of the one-sided Laplace transform.
 </p>
 
 </div>
-<section class="math-env math-definition" id="org718daec" aria-labelledby="org718daec-heading">
-<div class="math-heading" id="org718daec-heading">Definition 1 <span class="math-name">— One-sided Laplace transform</span></div>
+<section class="math-env math-definition" id="org407e1fa" aria-labelledby="org407e1fa-heading">
+<div class="math-heading" id="org407e1fa-heading">Definition 1 <span class="math-name">— One-sided Laplace transform</span></div>
 <p>
 Let <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mo>:</mo><mo stretchy="false">[</mo><mn>0</mn><mo separator="true">,</mo><mi mathvariant="normal">∞</mi><mo stretchy="false">)</mo><mo>→</mo><mi mathvariant="double-struck">C</mi></mrow><annotation encoding="application/x-tex">f:[0,\infty)\to\mathbb{C}</annotation></semantics></math>. The <i>one-sided Laplace transform</i> of <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi></mrow><annotation encoding="application/x-tex">f</annotation></semantics></math> is
 </p>
@@ -719,8 +719,8 @@ Before listing the transform pairs, let us record the scaling and shifting rules
 </p>
 
 </div>
-<section class="math-env math-theorem" id="org80e760b" aria-labelledby="org80e760b-heading">
-<div class="math-heading" id="org80e760b-heading">Theorem 2 <span class="math-name">— Scaling</span></div>
+<section class="math-env math-theorem" id="orgb7b9da3" aria-labelledby="orgb7b9da3-heading">
+<div class="math-heading" id="orgb7b9da3-heading">Theorem 2 <span class="math-name">— Scaling</span></div>
 <p>
 For <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>c</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">c&gt;0</annotation></semantics></math>,
 </p>
@@ -732,8 +732,8 @@ For <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>c</mi>
 </p>
 </section>
 
-<section class="math-env math-proof" id="orgc605cc7" aria-labelledby="orgc605cc7-heading">
-<div class="math-heading" id="orgc605cc7-heading">Proof.</div>
+<section class="math-env math-proof" id="org5cb173e" aria-labelledby="org5cb173e-heading">
+<div class="math-heading" id="org5cb173e-heading">Proof.</div>
 <p>
 Substitute <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>u</mi><mo>=</mo><mi>c</mi><mi>x</mi></mrow><annotation encoding="application/x-tex">u=cx</annotation></semantics></math>:
 </p>
@@ -748,8 +748,8 @@ Substitute <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi
 <span class="math-qed" aria-label="End of proof">□</span>
 </section>
 
-<section class="math-env math-theorem" id="org29019b1" aria-labelledby="org29019b1-heading">
-<div class="math-heading" id="org29019b1-heading">Theorem 3 <span class="math-name">— Shifting the transform variable</span></div>
+<section class="math-env math-theorem" id="orge660dc0" aria-labelledby="orge660dc0-heading">
+<div class="math-heading" id="orge660dc0-heading">Theorem 3 <span class="math-name">— Shifting the transform variable</span></div>
 <p>
 For <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>∈</mo><mi mathvariant="double-struck">R</mi></mrow><annotation encoding="application/x-tex">a\in\mathbb{R}</annotation></semantics></math>,
 </p>
@@ -761,8 +761,8 @@ For <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi>
 </p>
 </section>
 
-<section class="math-env math-proof" id="orgb73fa94" aria-labelledby="orgb73fa94-heading">
-<div class="math-heading" id="orgb73fa94-heading">Proof.</div>
+<section class="math-env math-proof" id="org1c5a8af" aria-labelledby="org1c5a8af-heading">
+<div class="math-heading" id="org1c5a8af-heading">Proof.</div>
 <p>
 Combine the exponential factors:
 </p>
@@ -782,8 +782,8 @@ Shifting the original variable instead requires a delay. Write <math xmlns="http
 </p>
 
 </div>
-<section class="math-env math-theorem" id="orgd7af218" aria-labelledby="orgd7af218-heading">
-<div class="math-heading" id="orgd7af218-heading">Theorem 4 <span class="math-name">— Shifting the original variable</span></div>
+<section class="math-env math-theorem" id="orgedb384f" aria-labelledby="orgedb384f-heading">
+<div class="math-heading" id="orgedb384f-heading">Theorem 4 <span class="math-name">— Shifting the original variable</span></div>
 <p>
 For <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>c</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">c\geq0</annotation></semantics></math>,
 </p>
@@ -795,8 +795,8 @@ For <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>c</mi>
 </p>
 </section>
 
-<section class="math-env math-proof" id="orga7ee1f1" aria-labelledby="orga7ee1f1-heading">
-<div class="math-heading" id="orga7ee1f1-heading">Proof.</div>
+<section class="math-env math-proof" id="org93c9817" aria-labelledby="org93c9817-heading">
+<div class="math-heading" id="org93c9817-heading">Proof.</div>
 <p>
 Substitute <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>u</mi><mo>=</mo><mi>x</mi><mo>−</mo><mi>c</mi></mrow><annotation encoding="application/x-tex">u=x-c</annotation></semantics></math>:
 </p>
@@ -969,20 +969,20 @@ The last row is understood in the sense of distributions: <math xmlns="http://ww
 </div>
 </div>
 </div>
-<div id="outline-container-org5fea6cd" class="outline-2">
-<h2 id="org5fea6cd"><span class="section-number-2">2.</span> Applications</h2>
+<div id="outline-container-org2ca7553" class="outline-2">
+<h2 id="org2ca7553"><span class="section-number-2">2.</span> Applications</h2>
 <div class="outline-text-2" id="text-2">
 </div>
-<div id="outline-container-orgcdd3d88" class="outline-3">
-<h3 id="orgcdd3d88"><span class="section-number-3">2.1.</span> Transforming a Parameter and Inverting</h3>
+<div id="outline-container-org089a12f" class="outline-3">
+<h3 id="org089a12f"><span class="section-number-3">2.1.</span> Transforming a Parameter and Inverting</h3>
 <div class="outline-text-3" id="text-2-1">
 <div class="math-prose"><p>
 The first method is to regard an integral as a function of a parameter, take its Laplace transform, and then recover the original function by identifying the inverse transform.
 </p>
 
 </div>
-<section class="math-env math-theorem" id="orgcada11a" aria-labelledby="orgcada11a-heading">
-<div class="math-heading" id="orgcada11a-heading">Theorem 5 <span class="math-name">— Uniqueness and inverse transformation</span></div>
+<section class="math-env math-theorem" id="org8650f04" aria-labelledby="org8650f04-heading">
+<div class="math-heading" id="org8650f04-heading">Theorem 5 <span class="math-name">— Uniqueness and inverse transformation</span></div>
 <p>
 Let <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mo separator="true">,</mo><mi>g</mi><mo>:</mo><mo stretchy="false">[</mo><mn>0</mn><mo separator="true">,</mo><mi mathvariant="normal">∞</mi><mo stretchy="false">)</mo><mo>→</mo><mi mathvariant="double-struck">C</mi></mrow><annotation encoding="application/x-tex">f,g:[0,\infty)\to\mathbb{C}</annotation></semantics></math> be continuous functions of exponential order. If their Laplace transforms agree for all sufficiently large real <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi></mrow><annotation encoding="application/x-tex">s</annotation></semantics></math>, then <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mo stretchy="false">(</mo><mi>x</mi><mo stretchy="false">)</mo><mo>=</mo><mi>g</mi><mo stretchy="false">(</mo><mi>x</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">f(x)=g(x)</annotation></semantics></math> for every <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x\geq0</annotation></semantics></math>.
 </p>
@@ -1005,8 +1005,8 @@ In practice, we often recover the function by matching its transform with an ent
 </p>
 
 </div>
-<section class="math-env math-examp" id="orgcb1c8bf" aria-labelledby="orgcb1c8bf-heading">
-<div class="math-heading" id="orgcb1c8bf-heading">Example 6 <span class="math-name">— A cosine integral with a quadratic denominator</span></div>
+<section class="math-env math-examp" id="org2e1c4c6" aria-labelledby="org2e1c4c6-heading">
+<div class="math-heading" id="org2e1c4c6-heading">Example 6 <span class="math-name">— A cosine integral with a quadratic denominator</span></div>
 <p>
 For <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a&gt;0</annotation></semantics></math> and <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>b</mi><mo>∈</mo><mi mathvariant="double-struck">R</mi></mrow><annotation encoding="application/x-tex">b\in\mathbb{R}</annotation></semantics></math>,
 </p>
@@ -1036,8 +1036,8 @@ More generally, a subscript on <math xmlns="http://www.w3.org/1998/Math/MathML">
 </p>
 
 </div>
-<section class="math-env math-proof" id="org9ed8573" aria-labelledby="org9ed8573-heading">
-<div class="math-heading" id="org9ed8573-heading">Proof.</div>
+<section class="math-env math-proof" id="orgaf51cb8" aria-labelledby="orgaf51cb8-heading">
+<div class="math-heading" id="orgaf51cb8-heading">Proof.</div>
 <p>
 Fix <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a&gt;0</annotation></semantics></math> and, for <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>b</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">b\geq0</annotation></semantics></math>, write
 </p>
@@ -1111,16 +1111,16 @@ Motivation: the parameter <math xmlns="http://www.w3.org/1998/Math/MathML"><sema
 </div>
 </div>
 </div>
-<div id="outline-container-orga8cfdf0" class="outline-3">
-<h3 id="orga8cfdf0"><span class="section-number-3">2.2.</span> Transferring a Transform Between Factors</h3>
+<div id="outline-container-orgb2147c9" class="outline-3">
+<h3 id="orgb2147c9"><span class="section-number-3">2.2.</span> Transferring a Transform Between Factors</h3>
 <div class="outline-text-3" id="text-2-2">
 <div class="math-prose"><p>
 The following identity lets us move a Laplace transform from one factor of an integral to the other.
 </p>
 
 </div>
-<section class="math-env math-theorem" id="org1c5da58" aria-labelledby="org1c5da58-heading">
-<div class="math-heading" id="org1c5da58-heading">Theorem 7 <span class="math-name">— An integral identity for Laplace transforms</span></div>
+<section class="math-env math-theorem" id="org6b1a153" aria-labelledby="org6b1a153-heading">
+<div class="math-heading" id="org6b1a153-heading">Theorem 7 <span class="math-name">— An integral identity for Laplace transforms</span></div>
 <p>
 Let <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>=</mo><mi mathvariant="script">L</mi><mo stretchy="false">{</mo><mi>f</mi><mo stretchy="false">}</mo></mrow><annotation encoding="application/x-tex">F=\mathcal{L}\{f\}</annotation></semantics></math> and <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>G</mi><mo>=</mo><mi mathvariant="script">L</mi><mo stretchy="false">{</mo><mi>g</mi><mo stretchy="false">}</mo></mrow><annotation encoding="application/x-tex">G=\mathcal{L}\{g\}</annotation></semantics></math>, where <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi></mrow><annotation encoding="application/x-tex">f</annotation></semantics></math> and <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>g</mi></mrow><annotation encoding="application/x-tex">g</annotation></semantics></math> are measurable and their transforms converge absolutely for every positive real argument. Suppose also that
 </p>
@@ -1143,8 +1143,8 @@ Then
 </p>
 </section>
 
-<section class="math-env math-proof" id="org3df6db5" aria-labelledby="org3df6db5-heading">
-<div class="math-heading" id="org3df6db5-heading">Proof.</div>
+<section class="math-env math-proof" id="org76ee334" aria-labelledby="org76ee334-heading">
+<div class="math-heading" id="org76ee334-heading">Proof.</div>
 <p>
 The absolute integrability assumption allows us to interchange the order of integration:
 </p>
@@ -1173,8 +1173,8 @@ The integration variables are dummy variables, so we can equally write this as
 </p>
 
 </div>
-<section class="math-env math-examp" id="org0c3fe2a" aria-labelledby="org0c3fe2a-heading">
-<div class="math-heading" id="org0c3fe2a-heading">Example 8 <span class="math-name">— An integral involving one minus a cosine</span></div>
+<section class="math-env math-examp" id="org08f1f42" aria-labelledby="org08f1f42-heading">
+<div class="math-heading" id="org08f1f42-heading">Example 8 <span class="math-name">— An integral involving one minus a cosine</span></div>
 <p>
 For <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>∈</mo><mi mathvariant="double-struck">R</mi></mrow><annotation encoding="application/x-tex">a\in\mathbb{R}</annotation></semantics></math>,
 </p>
@@ -1186,8 +1186,8 @@ For <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi>
 </p>
 </section>
 
-<section class="math-env math-proof" id="orgd24847a" aria-labelledby="orgd24847a-heading">
-<div class="math-heading" id="orgd24847a-heading">Proof.</div>
+<section class="math-env math-proof" id="org56a9777" aria-labelledby="org56a9777-heading">
+<div class="math-heading" id="org56a9777-heading">Proof.</div>
 <p>
 The case <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a=0</annotation></semantics></math> is immediate. For <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo mathvariant="normal">≠</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a\neq0</annotation></semantics></math>, choose
 </p>
@@ -1210,7 +1210,7 @@ F(s)=\frac1s-\frac{s}{s^2+a^2}
 </p>
 
 <p>
-The integral on the left converges: <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>≤</mo><mn>1</mn><mo>−</mo><mi>cos</mi><mo>⁡</mo><mo stretchy="false">(</mo><mi>a</mi><mi>x</mi><mo stretchy="false">)</mo><mo>≤</mo><msup><mi>a</mi><mn>2</mn></msup><msup><mi>x</mi><mn>2</mn></msup><mi mathvariant="normal">/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">0\leq1-\cos(ax)\leq a^2x^2/2</annotation></semantics></math> near zero, while <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><mi>cos</mi><mo>⁡</mo><mo stretchy="false">(</mo><mi>a</mi><mi>x</mi><mo stretchy="false">)</mo><mo>≤</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">1-\cos(ax)\leq2</annotation></semantics></math> controls the tail. Since <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi></mrow><annotation encoding="application/x-tex">f</annotation></semantics></math> and <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>g</mi></mrow><annotation encoding="application/x-tex">g</annotation></semantics></math> are nonnegative, Tonelli's theorem identifies the absolute double integral in <a class="math-ref" href="#org1c5da58">the integral identity</a> with this finite integral. We may therefore apply the identity to obtain
+The integral on the left converges: <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>≤</mo><mn>1</mn><mo>−</mo><mi>cos</mi><mo>⁡</mo><mo stretchy="false">(</mo><mi>a</mi><mi>x</mi><mo stretchy="false">)</mo><mo>≤</mo><msup><mi>a</mi><mn>2</mn></msup><msup><mi>x</mi><mn>2</mn></msup><mi mathvariant="normal">/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">0\leq1-\cos(ax)\leq a^2x^2/2</annotation></semantics></math> near zero, while <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><mi>cos</mi><mo>⁡</mo><mo stretchy="false">(</mo><mi>a</mi><mi>x</mi><mo stretchy="false">)</mo><mo>≤</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">1-\cos(ax)\leq2</annotation></semantics></math> controls the tail. Since <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi></mrow><annotation encoding="application/x-tex">f</annotation></semantics></math> and <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>g</mi></mrow><annotation encoding="application/x-tex">g</annotation></semantics></math> are nonnegative, Tonelli's theorem identifies the absolute double integral in <a class="math-ref" href="#org6b1a153">the integral identity</a> with this finite integral. We may therefore apply the identity to obtain
 </p>
 
 <p>
@@ -1231,8 +1231,8 @@ Motivation: start with the visible factor <math xmlns="http://www.w3.org/1998/Ma
 </p>
 
 </div>
-<section class="math-env math-examp" id="org6c1b3d4" aria-labelledby="org6c1b3d4-heading">
-<div class="math-heading" id="org6c1b3d4-heading">Example 9 <span class="math-name">— A sine integral with a fractional power</span></div>
+<section class="math-env math-examp" id="org54ad65c" aria-labelledby="org54ad65c-heading">
+<div class="math-heading" id="org54ad65c-heading">Example 9 <span class="math-name">— A sine integral with a fractional power</span></div>
 <p>
 <math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msubsup><mo>∫</mo><mn>0</mn><mi mathvariant="normal">∞</mi></msubsup><mfrac><mrow><mi>sin</mi><mo>⁡</mo><mi>x</mi></mrow><msup><mi>x</mi><mrow><mn>3</mn><mi mathvariant="normal">/</mi><mn>2</mn></mrow></msup></mfrac><mtext> </mtext><mi mathvariant="normal">d</mi><mi>x</mi><mo>=</mo><msqrt><mrow><mn>2</mn><mi>π</mi></mrow></msqrt><mi mathvariant="normal">.</mi></mrow><annotation encoding="application/x-tex">
 \int_0^\infty\frac{\sin x}{x^{3/2}}\,\mathrm{d}x=\sqrt{2\pi}.
@@ -1240,8 +1240,8 @@ Motivation: start with the visible factor <math xmlns="http://www.w3.org/1998/Ma
 </p>
 </section>
 
-<section class="math-env math-proof" id="org9881c1e" aria-labelledby="org9881c1e-heading">
-<div class="math-heading" id="org9881c1e-heading">Proof.</div>
+<section class="math-env math-proof" id="orgab6d12d" aria-labelledby="orgab6d12d-heading">
+<div class="math-heading" id="orgab6d12d-heading">Proof.</div>
 <p>
 Choose
 </p>
@@ -1276,7 +1276,7 @@ The original integral is absolutely convergent: near zero, <math xmlns="http://w
 </p>
 
 <p>
-Thus <a class="math-ref" href="#org1c5da58">the integral identity</a> applies, and
+Thus <a class="math-ref" href="#org6b1a153">the integral identity</a> applies, and
 </p>
 
 <p>
@@ -1339,16 +1339,16 @@ Motivation: recognize <math xmlns="http://www.w3.org/1998/Math/MathML"><semantic
 </div>
 </div>
 </div>
-<div id="outline-container-org982a42a" class="outline-3">
-<h3 id="org982a42a"><span class="section-number-3">2.3.</span> Dividing by the Original Variable</h3>
+<div id="outline-container-orged7b091" class="outline-3">
+<h3 id="orged7b091"><span class="section-number-3">2.3.</span> Dividing by the Original Variable</h3>
 <div class="outline-text-3" id="text-2-3">
 <div class="math-prose"><p>
 Dividing a function by <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi></mrow><annotation encoding="application/x-tex">x</annotation></semantics></math> corresponds to integrating its Laplace transform with respect to the transform variable.
 </p>
 
 </div>
-<section class="math-env math-theorem" id="org7e73685" aria-labelledby="org7e73685-heading">
-<div class="math-heading" id="org7e73685-heading">Theorem 10 <span class="math-name">— Division by the original variable</span></div>
+<section class="math-env math-theorem" id="org9a4bc4e" aria-labelledby="org9a4bc4e-heading">
+<div class="math-heading" id="org9a4bc4e-heading">Theorem 10 <span class="math-name">— Division by the original variable</span></div>
 <p>
 Let <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>=</mo><mi mathvariant="script">L</mi><mo stretchy="false">{</mo><mi>f</mi><mo stretchy="false">}</mo></mrow><annotation encoding="application/x-tex">F=\mathcal{L}\{f\}</annotation></semantics></math>, and let <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>∈</mo><mi mathvariant="double-struck">R</mi></mrow><annotation encoding="application/x-tex">s\in\mathbb{R}</annotation></semantics></math> be such that <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo stretchy="false">(</mo><mi>u</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">F(u)</annotation></semantics></math> exists for every <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>u</mi><mo>≥</mo><mi>s</mi></mrow><annotation encoding="application/x-tex">u\geq s</annotation></semantics></math> and
 </p>
@@ -1371,8 +1371,8 @@ Then
 </p>
 </section>
 
-<section class="math-env math-proof" id="org838138a" aria-labelledby="org838138a-heading">
-<div class="math-heading" id="org838138a-heading">Proof.</div>
+<section class="math-env math-proof" id="org93a3250" aria-labelledby="org93a3250-heading">
+<div class="math-heading" id="org93a3250-heading">Proof.</div>
 <p>
 Since <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mo>∫</mo><mi>s</mi><mi mathvariant="normal">∞</mi></msubsup><msup><mi>e</mi><mrow><mo>−</mo><mi>u</mi><mi>x</mi></mrow></msup><mtext> </mtext><mi mathvariant="normal">d</mi><mi>u</mi><mo>=</mo><msup><mi>e</mi><mrow><mo>−</mo><mi>s</mi><mi>x</mi></mrow></msup><mi mathvariant="normal">/</mi><mi>x</mi></mrow><annotation encoding="application/x-tex">\int_s^\infty e^{-ux}\,\mathrm{d}u=e^{-sx}/x</annotation></semantics></math> for <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x&gt;0</annotation></semantics></math>, the absolute integrability assumption allows us to interchange the integrals:
 </p>
@@ -1388,8 +1388,8 @@ Since <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup
 <span class="math-qed" aria-label="End of proof">□</span>
 </section>
 
-<section class="math-env math-examp" id="orgd93b546" aria-labelledby="orgd93b546-heading">
-<div class="math-heading" id="orgd93b546-heading">Example 11 <span class="math-name">— The Dirichlet integral</span></div>
+<section class="math-env math-examp" id="org75e8f2b" aria-labelledby="org75e8f2b-heading">
+<div class="math-heading" id="org75e8f2b-heading">Example 11 <span class="math-name">— The Dirichlet integral</span></div>
 <p>
 <math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msubsup><mo>∫</mo><mn>0</mn><mi mathvariant="normal">∞</mi></msubsup><mfrac><mrow><mi>sin</mi><mo>⁡</mo><mi>x</mi></mrow><mi>x</mi></mfrac><mtext> </mtext><mi mathvariant="normal">d</mi><mi>x</mi><mo>=</mo><mfrac><mi>π</mi><mn>2</mn></mfrac><mi mathvariant="normal">.</mi></mrow><annotation encoding="application/x-tex">
 \int_0^\infty\frac{\sin x}{x}\,\mathrm{d}x=\frac{\pi}{2}.
@@ -1404,8 +1404,8 @@ This integral is <i>conditionally convergent</i>, not absolutely convergent:
 </p>
 </section>
 
-<section class="math-env math-proof" id="org6960344" aria-labelledby="org6960344-heading">
-<div class="math-heading" id="org6960344-heading">Proof.</div>
+<section class="math-env math-proof" id="org7f016e0" aria-labelledby="org7f016e0-heading">
+<div class="math-heading" id="org7f016e0-heading">Proof.</div>
 <p>
 Since <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="script">L</mi><mo stretchy="false">{</mo><mi>sin</mi><mo>⁡</mo><mi>x</mi><mo stretchy="false">}</mo><mo stretchy="false">(</mo><mi>u</mi><mo stretchy="false">)</mo><mo>=</mo><mn>1</mn><mi mathvariant="normal">/</mi><mo stretchy="false">(</mo><mn>1</mn><mo>+</mo><msup><mi>u</mi><mn>2</mn></msup><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\mathcal{L}\{\sin x\}(u)=1/(1+u^2)</annotation></semantics></math>, the theorem gives, for every <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">s&gt;0</annotation></semantics></math>,
 </p>
@@ -1486,16 +1486,16 @@ Motivation: the factor <math xmlns="http://www.w3.org/1998/Math/MathML"><semanti
 </div>
 </div>
 </div>
-<div id="outline-container-org639f1cb" class="outline-3">
-<h3 id="org639f1cb"><span class="section-number-3">2.4.</span> Periodic Functions</h3>
+<div id="outline-container-org52a8102" class="outline-3">
+<h3 id="org52a8102"><span class="section-number-3">2.4.</span> Periodic Functions</h3>
 <div class="outline-text-3" id="text-2-4">
 <div class="math-prose"><p>
 For a periodic function, we only need to integrate over one period.
 </p>
 
 </div>
-<section class="math-env math-theorem" id="org7e28cd9" aria-labelledby="org7e28cd9-heading">
-<div class="math-heading" id="org7e28cd9-heading">Theorem 12 <span class="math-name">— The transform of a periodic function</span></div>
+<section class="math-env math-theorem" id="org5fa9840" aria-labelledby="org5fa9840-heading">
+<div class="math-heading" id="org5fa9840-heading">Theorem 12 <span class="math-name">— The transform of a periodic function</span></div>
 <p>
 Let <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mo>:</mo><mo stretchy="false">[</mo><mn>0</mn><mo separator="true">,</mo><mi mathvariant="normal">∞</mi><mo stretchy="false">)</mo><mo>→</mo><mi mathvariant="double-struck">C</mi></mrow><annotation encoding="application/x-tex">f:[0,\infty)\to\mathbb{C}</annotation></semantics></math> have period <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">T&gt;0</annotation></semantics></math> and satisfy <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mo>∫</mo><mn>0</mn><mi>T</mi></msubsup><mi mathvariant="normal">∣</mi><mi>f</mi><mo stretchy="false">(</mo><mi>x</mi><mo stretchy="false">)</mo><mi mathvariant="normal">∣</mi><mtext> </mtext><mi mathvariant="normal">d</mi><mi>x</mi><mo>&lt;</mo><mi mathvariant="normal">∞</mi></mrow><annotation encoding="application/x-tex">\int_0^T|f(x)|\,\mathrm{d}x\lt\infty</annotation></semantics></math>. Then, for <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Re</mi><mo>⁡</mo><mi>s</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\operatorname{Re}s&gt;0</annotation></semantics></math>,
 </p>
@@ -1508,8 +1508,8 @@ Let <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi>
 </p>
 </section>
 
-<section class="math-env math-proof" id="org3402f73" aria-labelledby="org3402f73-heading">
-<div class="math-heading" id="org3402f73-heading">Proof.</div>
+<section class="math-env math-proof" id="org2d48189" aria-labelledby="org2d48189-heading">
+<div class="math-heading" id="org2d48189-heading">Proof.</div>
 <p>
 Write <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi><mo>=</mo><mi mathvariant="normal">Re</mi><mo>⁡</mo><mi>s</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\sigma=\operatorname{Re}s&gt;0</annotation></semantics></math>. Periodicity gives
 </p>
@@ -1541,8 +1541,8 @@ The final step is the geometric-series formula, since <math xmlns="http://www.w3
 <span class="math-qed" aria-label="End of proof">□</span>
 </section>
 
-<section class="math-env math-examp" id="org7e412f5" aria-labelledby="org7e412f5-heading">
-<div class="math-heading" id="org7e412f5-heading">Example 13 <span class="math-name">— An exponentially weighted absolute sine</span></div>
+<section class="math-env math-examp" id="org854dd6b" aria-labelledby="org854dd6b-heading">
+<div class="math-heading" id="org854dd6b-heading">Example 13 <span class="math-name">— An exponentially weighted absolute sine</span></div>
 <p>
 For <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a&gt;0</annotation></semantics></math>,
 </p>
@@ -1556,8 +1556,8 @@ For <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi>
 </p>
 </section>
 
-<section class="math-env math-proof" id="org6b1b3c5" aria-labelledby="org6b1b3c5-heading">
-<div class="math-heading" id="org6b1b3c5-heading">Proof.</div>
+<section class="math-env math-proof" id="orge51ebcb" aria-labelledby="orge51ebcb-heading">
+<div class="math-heading" id="orge51ebcb-heading">Proof.</div>
 <p>
 The function <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">∣</mi><mi>sin</mi><mo>⁡</mo><mi>x</mi><mi mathvariant="normal">∣</mi></mrow><annotation encoding="application/x-tex">|\sin x|</annotation></semantics></math> has period <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>π</mi></mrow><annotation encoding="application/x-tex">\pi</annotation></semantics></math> and equals <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>sin</mi><mo>⁡</mo><mi>x</mi></mrow><annotation encoding="application/x-tex">\sin x</annotation></semantics></math> on <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">[</mo><mn>0</mn><mo separator="true">,</mo><mi>π</mi><mo stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">[0,\pi]</annotation></semantics></math>. Applying the periodic-function formula at <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>=</mo><mi>a</mi></mrow><annotation encoding="application/x-tex">s=a</annotation></semantics></math> gives
 </p>
@@ -1594,16 +1594,16 @@ Motivation: the exponential factor already has the form of a Laplace kernel. Sin
 </div>
 </div>
 </div>
-<div id="outline-container-orgb1b285e" class="outline-3">
-<h3 id="orgb1b285e"><span class="section-number-3">2.5.</span> Multiplying by the Original Variable</h3>
+<div id="outline-container-org59b8fe0" class="outline-3">
+<h3 id="org59b8fe0"><span class="section-number-3">2.5.</span> Multiplying by the Original Variable</h3>
 <div class="outline-text-3" id="text-2-5">
 <div class="math-prose"><p>
 Multiplying by <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi></mrow><annotation encoding="application/x-tex">x</annotation></semantics></math> corresponds to differentiating the transform with respect to <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi></mrow><annotation encoding="application/x-tex">s</annotation></semantics></math>.
 </p>
 
 </div>
-<section class="math-env math-theorem" id="orgb4307ac" aria-labelledby="orgb4307ac-heading">
-<div class="math-heading" id="orgb4307ac-heading">Theorem 14 <span class="math-name">— Multiplication by the original variable</span></div>
+<section class="math-env math-theorem" id="org95117dc" aria-labelledby="org95117dc-heading">
+<div class="math-heading" id="org95117dc-heading">Theorem 14 <span class="math-name">— Multiplication by the original variable</span></div>
 <p>
 Let <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi></mrow><annotation encoding="application/x-tex">f</annotation></semantics></math> be locally integrable and of exponential order <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>α</mi></mrow><annotation encoding="application/x-tex">\alpha</annotation></semantics></math>, and write <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>=</mo><mi mathvariant="script">L</mi><mo stretchy="false">{</mo><mi>f</mi><mo stretchy="false">}</mo></mrow><annotation encoding="application/x-tex">F=\mathcal{L}\{f\}</annotation></semantics></math>. For <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Re</mi><mo>⁡</mo><mi>s</mi><mo>&gt;</mo><mi>α</mi></mrow><annotation encoding="application/x-tex">\operatorname{Re}s&gt;\alpha</annotation></semantics></math>,
 </p>
@@ -1615,8 +1615,8 @@ Let <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi>
 </p>
 </section>
 
-<section class="math-env math-proof" id="org8eebd37" aria-labelledby="org8eebd37-heading">
-<div class="math-heading" id="org8eebd37-heading">Proof.</div>
+<section class="math-env math-proof" id="orgeb591c4" aria-labelledby="orgeb591c4-heading">
+<div class="math-heading" id="orgeb591c4-heading">Proof.</div>
 <p>
 Inside the half-plane of convergence, exponential decay justifies differentiation under the integral sign:
 </p>
@@ -1630,8 +1630,8 @@ F&#x27;(s)=\frac{\mathrm{d}}{\mathrm{d}s}\int_0^\infty e^{-sx}f(x)\,\mathrm{d}x
 <span class="math-qed" aria-label="End of proof">□</span>
 </section>
 
-<section class="math-env math-examp" id="org89b0b6f" aria-labelledby="org89b0b6f-heading">
-<div class="math-heading" id="org89b0b6f-heading">Example 15 <span class="math-name">— An extra factor of the integration variable</span></div>
+<section class="math-env math-examp" id="orge2df41a" aria-labelledby="orge2df41a-heading">
+<div class="math-heading" id="orge2df41a-heading">Example 15 <span class="math-name">— An extra factor of the integration variable</span></div>
 <p>
 For <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a&gt;0</annotation></semantics></math> and <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>b</mi><mo>∈</mo><mi mathvariant="double-struck">R</mi></mrow><annotation encoding="application/x-tex">b\in\mathbb{R}</annotation></semantics></math>,
 </p>
@@ -1644,8 +1644,8 @@ For <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi>
 </p>
 </section>
 
-<section class="math-env math-proof" id="org515cca3" aria-labelledby="org515cca3-heading">
-<div class="math-heading" id="org515cca3-heading">Proof.</div>
+<section class="math-env math-proof" id="orge1c8586" aria-labelledby="orge1c8586-heading">
+<div class="math-heading" id="orge1c8586-heading">Proof.</div>
 <p>
 With <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>b</mi></mrow><annotation encoding="application/x-tex">b</annotation></semantics></math> fixed, the transform of <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>sin</mi><mo>⁡</mo><mo stretchy="false">(</mo><mi>b</mi><mi>x</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\sin(bx)</annotation></semantics></math> is <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo stretchy="false">(</mo><mi>s</mi><mo stretchy="false">)</mo><mo>=</mo><mi>b</mi><mi mathvariant="normal">/</mi><mo stretchy="false">(</mo><msup><mi>s</mi><mn>2</mn></msup><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">F(s)=b/(s^2+b^2)</annotation></semantics></math>. Differentiate with respect to <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi></mrow><annotation encoding="application/x-tex">s</annotation></semantics></math> and then evaluate at <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>=</mo><mi>a</mi></mrow><annotation encoding="application/x-tex">s=a</annotation></semantics></math>:
 </p>
@@ -1671,8 +1671,8 @@ Repeating the same differentiation gives the higher-order formula.
 </p>
 
 </div>
-<section class="math-env math-corollary" id="org29334f9" aria-labelledby="org29334f9-heading">
-<div class="math-heading" id="org29334f9-heading">Corollary 16 <span class="math-name">— Multiplication by powers of the original variable</span></div>
+<section class="math-env math-corollary" id="orgdeb02b2" aria-labelledby="orgdeb02b2-heading">
+<div class="math-heading" id="orgdeb02b2-heading">Corollary 16 <span class="math-name">— Multiplication by powers of the original variable</span></div>
 <p>
 Under the assumptions above, for every integer <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">n\geq0</annotation></semantics></math> and <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Re</mi><mo>⁡</mo><mi>s</mi><mo>&gt;</mo><mi>α</mi></mrow><annotation encoding="application/x-tex">\operatorname{Re}s&gt;\alpha</annotation></semantics></math>,
 </p>
@@ -1691,8 +1691,8 @@ Indeed, each derivative of <math xmlns="http://www.w3.org/1998/Math/MathML"><sem
 </div>
 </div>
 </div>
-<div id="outline-container-org97745d1" class="outline-3">
-<h3 id="org97745d1"><span class="section-number-3">2.6.</span> Differential Equations</h3>
+<div id="outline-container-org43b3a51" class="outline-3">
+<h3 id="org43b3a51"><span class="section-number-3">2.6.</span> Differential Equations</h3>
 <div class="outline-text-3" id="text-2-6">
 <div class="math-prose"><p>
 For constant-coefficient initial-value problems, Laplace transforms replace derivatives by algebraic expressions. Write <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>=</mo><mi mathvariant="script">L</mi><mo stretchy="false">{</mo><mi>f</mi><mo stretchy="false">}</mo></mrow><annotation encoding="application/x-tex">F=\mathcal{L}\{f\}</annotation></semantics></math> and assume the regularity and growth conditions stated below, with <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Re</mi><mo>⁡</mo><mi>s</mi></mrow><annotation encoding="application/x-tex">\operatorname{Re}s</annotation></semantics></math> sufficiently large.
@@ -1720,8 +1720,8 @@ Applying this identity repeatedly gives the second- and higher-order formulas.
 </p>
 
 </div>
-<section class="math-env math-theorem" id="org313b5ba" aria-labelledby="org313b5ba-heading">
-<div class="math-heading" id="org313b5ba-heading">Theorem 17 <span class="math-name">— Transforms of derivatives</span></div>
+<section class="math-env math-theorem" id="org500a091" aria-labelledby="org500a091-heading">
+<div class="math-heading" id="org500a091-heading">Theorem 17 <span class="math-name">— Transforms of derivatives</span></div>
 <p>
 Let <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>≥</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">n\geq1</annotation></semantics></math>, let <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mo>∈</mo><msup><mi>C</mi><mi>n</mi></msup><mo stretchy="false">(</mo><mo stretchy="false">[</mo><mn>0</mn><mo separator="true">,</mo><mi mathvariant="normal">∞</mi><mo stretchy="false">)</mo><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">f\in C^n([0,\infty))</annotation></semantics></math>, and suppose that <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mo separator="true">,</mo><msup><mi>f</mi><mo mathvariant="normal" lspace="0em" rspace="0em">′</mo></msup><mo separator="true">,</mo><mo>…</mo><mo separator="true">,</mo><msup><mi>f</mi><mrow><mo stretchy="false">(</mo><mi>n</mi><mo stretchy="false">)</mo></mrow></msup></mrow><annotation encoding="application/x-tex">f,f&#x27;,\ldots,f^{(n)}</annotation></semantics></math> are of exponential order. If <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>=</mo><mi mathvariant="script">L</mi><mo stretchy="false">{</mo><mi>f</mi><mo stretchy="false">}</mo></mrow><annotation encoding="application/x-tex">F=\mathcal{L}\{f\}</annotation></semantics></math>, then for <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Re</mi><mo>⁡</mo><mi>s</mi></mrow><annotation encoding="application/x-tex">\operatorname{Re}s</annotation></semantics></math> sufficiently large,
 </p>
@@ -1750,8 +1750,8 @@ To solve an initial-value problem, transform the equation, insert the initial va
 </p>
 
 </div>
-<section class="math-env math-examp" id="org98138dc" aria-labelledby="org98138dc-heading">
-<div class="math-heading" id="org98138dc-heading">Example 18 <span class="math-name">— A second-order initial-value problem</span></div>
+<section class="math-env math-examp" id="org045432c" aria-labelledby="org045432c-heading">
+<div class="math-heading" id="org045432c-heading">Example 18 <span class="math-name">— A second-order initial-value problem</span></div>
 <p>
 Solve
 </p>
@@ -1763,8 +1763,8 @@ y&#x27;&#x27;+3y&#x27;+2y=0,\qquad y(0)=1,\qquad y&#x27;(0)=0.
 </p>
 </section>
 
-<section class="math-env math-proof" id="org12328a6" aria-labelledby="org12328a6-heading">
-<div class="math-heading" id="org12328a6-heading">Proof.</div>
+<section class="math-env math-proof" id="org6c9ea3d" aria-labelledby="org6c9ea3d-heading">
+<div class="math-heading" id="org6c9ea3d-heading">Proof.</div>
 <p>
 Write <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Y</mi><mo stretchy="false">(</mo><mi>s</mi><mo stretchy="false">)</mo><mo>=</mo><mi mathvariant="script">L</mi><mo stretchy="false">{</mo><mi>y</mi><mo stretchy="false">}</mo><mo stretchy="false">(</mo><mi>s</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">Y(s)=\mathcal{L}\{y\}(s)</annotation></semantics></math>. Transforming the equation and inserting the initial values gives
 </p>
@@ -1820,8 +1820,8 @@ Motivation: constant coefficients make every derivative contribute a polynomial 
 </div>
 </div>
 </div>
-<div id="outline-container-orgfdce848" class="outline-2">
-<h2 id="orgfdce848"><span class="section-number-2">3.</span> Summary</h2>
+<div id="outline-container-org25c5653" class="outline-2">
+<h2 id="org25c5653"><span class="section-number-2">3.</span> Summary</h2>
 <div class="outline-text-2" id="text-3">
 <div class="math-prose"><p>
 Write <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>=</mo><mi mathvariant="script">L</mi><mo stretchy="false">{</mo><mi>f</mi><mo stretchy="false">}</mo></mrow><annotation encoding="application/x-tex">F=\mathcal{L}\{f\}</annotation></semantics></math> and <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>G</mi><mo>=</mo><mi mathvariant="script">L</mi><mo stretchy="false">{</mo><mi>g</mi><mo stretchy="false">}</mo></mrow><annotation encoding="application/x-tex">G=\mathcal{L}\{g\}</annotation></semantics></math>. Each formula below is used under the assumptions stated in its corresponding theorem.
@@ -1844,62 +1844,62 @@ Write <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</m
 </thead>
 <tbody>
 <tr>
-<td class="org-left"><a class="math-ref" href="#org80e760b">Scaling</a></td>
+<td class="org-left"><a class="math-ref" href="#orgb7b9da3">Scaling</a></td>
 <td class="org-left"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mstyle scriptlevel="0" displaystyle="true"><mi mathvariant="script">L</mi><mo stretchy="false">{</mo><mi>f</mi><mo stretchy="false">(</mo><mi>c</mi><mi>x</mi><mo stretchy="false">)</mo><mo stretchy="false">}</mo><mo stretchy="false">(</mo><mi>s</mi><mo stretchy="false">)</mo><mo>=</mo><mfrac><mn>1</mn><mi>c</mi></mfrac><mi>F</mi><mo stretchy="false">(</mo><mi>s</mi><mi mathvariant="normal">/</mi><mi>c</mi><mo stretchy="false">)</mo><mo separator="true">,</mo><mspace width="1em"/><mi>c</mi><mo>&gt;</mo><mn>0</mn></mstyle></mrow><annotation encoding="application/x-tex">\displaystyle \mathcal{L}\{f(cx)\}(s)=\frac1cF(s/c),\quad c&gt;0</annotation></semantics></math></td>
 </tr>
 
 <tr>
-<td class="org-left"><a class="math-ref" href="#org29019b1">Transform-variable shift</a></td>
+<td class="org-left"><a class="math-ref" href="#orge660dc0">Transform-variable shift</a></td>
 <td class="org-left"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="script">L</mi><mo stretchy="false">{</mo><msup><mi>e</mi><mrow><mi>a</mi><mi>x</mi></mrow></msup><mi>f</mi><mo stretchy="false">(</mo><mi>x</mi><mo stretchy="false">)</mo><mo stretchy="false">}</mo><mo stretchy="false">(</mo><mi>s</mi><mo stretchy="false">)</mo><mo>=</mo><mi>F</mi><mo stretchy="false">(</mo><mi>s</mi><mo>−</mo><mi>a</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\mathcal{L}\{e^{ax}f(x)\}(s)=F(s-a)</annotation></semantics></math></td>
 </tr>
 
 <tr>
-<td class="org-left"><a class="math-ref" href="#orgd7af218">Time delay</a></td>
+<td class="org-left"><a class="math-ref" href="#orgedb384f">Time delay</a></td>
 <td class="org-left"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="script">L</mi><mo stretchy="false">{</mo><mi>H</mi><mo stretchy="false">(</mo><mi>x</mi><mo>−</mo><mi>c</mi><mo stretchy="false">)</mo><mi>f</mi><mo stretchy="false">(</mo><mi>x</mi><mo>−</mo><mi>c</mi><mo stretchy="false">)</mo><mo stretchy="false">}</mo><mo stretchy="false">(</mo><mi>s</mi><mo stretchy="false">)</mo><mo>=</mo><msup><mi>e</mi><mrow><mo>−</mo><mi>c</mi><mi>s</mi></mrow></msup><mi>F</mi><mo stretchy="false">(</mo><mi>s</mi><mo stretchy="false">)</mo><mo separator="true">,</mo><mspace width="1em"/><mi>c</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\mathcal{L}\{H(x-c)f(x-c)\}(s)=e^{-cs}F(s),\quad c\geq0</annotation></semantics></math></td>
 </tr>
 
 <tr>
-<td class="org-left"><a class="math-ref" href="#orgcada11a">Uniqueness and inversion</a></td>
+<td class="org-left"><a class="math-ref" href="#org8650f04">Uniqueness and inversion</a></td>
 <td class="org-left"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi mathvariant="script">L</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup><mo stretchy="false">{</mo><mi mathvariant="script">L</mi><mo stretchy="false">{</mo><mi>f</mi><mo stretchy="false">}</mo><mo stretchy="false">}</mo><mo>=</mo><mi>f</mi></mrow><annotation encoding="application/x-tex">\mathcal{L}^{-1}\{\mathcal{L}\{f\}\}=f</annotation></semantics></math></td>
 </tr>
 
 <tr>
-<td class="org-left"><a class="math-ref" href="#org1c5da58">Integral identity</a></td>
+<td class="org-left"><a class="math-ref" href="#org6b1a153">Integral identity</a></td>
 <td class="org-left"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mstyle scriptlevel="0" displaystyle="true"><msubsup><mo>∫</mo><mn>0</mn><mi mathvariant="normal">∞</mi></msubsup><mi>f</mi><mo stretchy="false">(</mo><mi>x</mi><mo stretchy="false">)</mo><mi>G</mi><mo stretchy="false">(</mo><mi>x</mi><mo stretchy="false">)</mo><mtext> </mtext><mi mathvariant="normal">d</mi><mi>x</mi><mo>=</mo><msubsup><mo>∫</mo><mn>0</mn><mi mathvariant="normal">∞</mi></msubsup><mi>F</mi><mo stretchy="false">(</mo><mi>s</mi><mo stretchy="false">)</mo><mi>g</mi><mo stretchy="false">(</mo><mi>s</mi><mo stretchy="false">)</mo><mtext> </mtext><mi mathvariant="normal">d</mi><mi>s</mi></mstyle></mrow><annotation encoding="application/x-tex">\displaystyle \int_0^\infty f(x)G(x)\,\mathrm{d}x=\int_0^\infty F(s)g(s)\,\mathrm{d}s</annotation></semantics></math></td>
 </tr>
 
 <tr>
-<td class="org-left"><a class="math-ref" href="#org7e73685">Division by the original variable</a></td>
+<td class="org-left"><a class="math-ref" href="#org9a4bc4e">Division by the original variable</a></td>
 <td class="org-left"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mstyle scriptlevel="0" displaystyle="true"><mi mathvariant="script">L</mi><mo stretchy="false">{</mo><mi>f</mi><mo stretchy="false">(</mo><mi>x</mi><mo stretchy="false">)</mo><mi mathvariant="normal">/</mi><mi>x</mi><mo stretchy="false">}</mo><mo stretchy="false">(</mo><mi>s</mi><mo stretchy="false">)</mo><mo>=</mo><msubsup><mo>∫</mo><mi>s</mi><mi mathvariant="normal">∞</mi></msubsup><mi>F</mi><mo stretchy="false">(</mo><mi>u</mi><mo stretchy="false">)</mo><mtext> </mtext><mi mathvariant="normal">d</mi><mi>u</mi></mstyle></mrow><annotation encoding="application/x-tex">\displaystyle \mathcal{L}\{f(x)/x\}(s)=\int_s^\infty F(u)\,\mathrm{d}u</annotation></semantics></math></td>
 </tr>
 
 <tr>
-<td class="org-left"><a class="math-ref" href="#org7e28cd9">Periodic functions</a></td>
+<td class="org-left"><a class="math-ref" href="#org5fa9840">Periodic functions</a></td>
 <td class="org-left"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mstyle scriptlevel="0" displaystyle="true"><mi>F</mi><mo stretchy="false">(</mo><mi>s</mi><mo stretchy="false">)</mo><mo>=</mo><mfrac><mrow><msubsup><mo>∫</mo><mn>0</mn><mi>T</mi></msubsup><msup><mi>e</mi><mrow><mo>−</mo><mi>s</mi><mi>x</mi></mrow></msup><mi>f</mi><mo stretchy="false">(</mo><mi>x</mi><mo stretchy="false">)</mo><mtext> </mtext><mi mathvariant="normal">d</mi><mi>x</mi></mrow><mrow><mn>1</mn><mo>−</mo><msup><mi>e</mi><mrow><mo>−</mo><mi>s</mi><mi>T</mi></mrow></msup></mrow></mfrac><mo separator="true">,</mo><mspace width="1em"/><mi>f</mi><mo stretchy="false">(</mo><mi>x</mi><mo>+</mo><mi>T</mi><mo stretchy="false">)</mo><mo>=</mo><mi>f</mi><mo stretchy="false">(</mo><mi>x</mi><mo stretchy="false">)</mo></mstyle></mrow><annotation encoding="application/x-tex">\displaystyle F(s)=\frac{\int_0^T e^{-sx}f(x)\,\mathrm{d}x}{1-e^{-sT}},\quad f(x+T)=f(x)</annotation></semantics></math></td>
 </tr>
 
 <tr>
-<td class="org-left"><a class="math-ref" href="#orgb4307ac">Multiplication by the original variable</a></td>
+<td class="org-left"><a class="math-ref" href="#org95117dc">Multiplication by the original variable</a></td>
 <td class="org-left"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi mathvariant="script">L</mi><mi>x</mi></msub><mo stretchy="false">{</mo><mi>x</mi><mi>f</mi><mo stretchy="false">(</mo><mi>x</mi><mo stretchy="false">)</mo><mo stretchy="false">}</mo><mo stretchy="false">(</mo><mi>s</mi><mo stretchy="false">)</mo><mo>=</mo><mo>−</mo><msup><mi>F</mi><mo mathvariant="normal" lspace="0em" rspace="0em">′</mo></msup><mo stretchy="false">(</mo><mi>s</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\mathcal{L}_x\{xf(x)\}(s)=-F&#x27;(s)</annotation></semantics></math></td>
 </tr>
 
 <tr>
-<td class="org-left"><a class="math-ref" href="#org29334f9">Multiplication by powers</a></td>
+<td class="org-left"><a class="math-ref" href="#orgdeb02b2">Multiplication by powers</a></td>
 <td class="org-left"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi mathvariant="script">L</mi><mi>x</mi></msub><mo stretchy="false">{</mo><msup><mi>x</mi><mi>n</mi></msup><mi>f</mi><mo stretchy="false">(</mo><mi>x</mi><mo stretchy="false">)</mo><mo stretchy="false">}</mo><mo stretchy="false">(</mo><mi>s</mi><mo stretchy="false">)</mo><mo>=</mo><mo stretchy="false">(</mo><mo>−</mo><mn>1</mn><msup><mo stretchy="false">)</mo><mi>n</mi></msup><msup><mi>F</mi><mrow><mo stretchy="false">(</mo><mi>n</mi><mo stretchy="false">)</mo></mrow></msup><mo stretchy="false">(</mo><mi>s</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\mathcal{L}_x\{x^n f(x)\}(s)=(-1)^nF^{(n)}(s)</annotation></semantics></math></td>
 </tr>
 
 <tr>
-<td class="org-left"><a class="math-ref" href="#org313b5ba">First derivative</a></td>
+<td class="org-left"><a class="math-ref" href="#org500a091">First derivative</a></td>
 <td class="org-left"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="script">L</mi><mo stretchy="false">{</mo><msup><mi>f</mi><mo mathvariant="normal" lspace="0em" rspace="0em">′</mo></msup><mo stretchy="false">}</mo><mo stretchy="false">(</mo><mi>s</mi><mo stretchy="false">)</mo><mo>=</mo><mi>s</mi><mi>F</mi><mo stretchy="false">(</mo><mi>s</mi><mo stretchy="false">)</mo><mo>−</mo><mi>f</mi><mo stretchy="false">(</mo><mn>0</mn><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\mathcal{L}\{f&#x27;\}(s)=sF(s)-f(0)</annotation></semantics></math></td>
 </tr>
 
 <tr>
-<td class="org-left"><a class="math-ref" href="#org313b5ba">Second derivative</a></td>
+<td class="org-left"><a class="math-ref" href="#org500a091">Second derivative</a></td>
 <td class="org-left"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="script">L</mi><mo stretchy="false">{</mo><msup><mi>f</mi><mrow><mo mathvariant="normal">′</mo><mo mathvariant="normal">′</mo></mrow></msup><mo stretchy="false">}</mo><mo stretchy="false">(</mo><mi>s</mi><mo stretchy="false">)</mo><mo>=</mo><msup><mi>s</mi><mn>2</mn></msup><mi>F</mi><mo stretchy="false">(</mo><mi>s</mi><mo stretchy="false">)</mo><mo>−</mo><mi>s</mi><mi>f</mi><mo stretchy="false">(</mo><mn>0</mn><mo stretchy="false">)</mo><mo>−</mo><msup><mi>f</mi><mo mathvariant="normal" lspace="0em" rspace="0em">′</mo></msup><mo stretchy="false">(</mo><mn>0</mn><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\mathcal{L}\{f&#x27;&#x27;\}(s)=s^2F(s)-sf(0)-f&#x27;(0)</annotation></semantics></math></td>
 </tr>
 
 <tr>
-<td class="org-left"><a class="math-ref" href="#org313b5ba">nth derivative</a></td>
+<td class="org-left"><a class="math-ref" href="#org500a091">nth derivative</a></td>
 <td class="org-left"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mstyle scriptlevel="0" displaystyle="true"><mi mathvariant="script">L</mi><mo stretchy="false">{</mo><msup><mi>f</mi><mrow><mo stretchy="false">(</mo><mi>n</mi><mo stretchy="false">)</mo></mrow></msup><mo stretchy="false">}</mo><mo stretchy="false">(</mo><mi>s</mi><mo stretchy="false">)</mo><mo>=</mo><msup><mi>s</mi><mi>n</mi></msup><mi>F</mi><mo stretchy="false">(</mo><mi>s</mi><mo stretchy="false">)</mo><mo>−</mo><munderover><mo>∑</mo><mrow><mi>k</mi><mo>=</mo><mn>0</mn></mrow><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow></munderover><msup><mi>s</mi><mrow><mi>n</mi><mo>−</mo><mn>1</mn><mo>−</mo><mi>k</mi></mrow></msup><msup><mi>f</mi><mrow><mo stretchy="false">(</mo><mi>k</mi><mo stretchy="false">)</mo></mrow></msup><mo stretchy="false">(</mo><mn>0</mn><mo stretchy="false">)</mo></mstyle></mrow><annotation encoding="application/x-tex">\displaystyle \mathcal{L}\{f^{(n)}\}(s)=s^nF(s)-\sum_{k=0}^{n-1}s^{n-1-k}f^{(k)}(0)</annotation></semantics></math></td>
 </tr>
 </tbody>
@@ -1917,16 +1917,16 @@ Write <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</m
       <dc:creator>Yijia Zhao</dc:creator>
       <pubDate>Fri, 16 Oct 2026 00:00:00 +0100</pubDate>
       <description>A practical guide to proving boundedness and working with suprema and infima, with an emphasis on quantifiers and choosing suitable elements.</description>
-      <content:encoded><![CDATA[<div id="outline-container-orgdd21073" class="outline-2">
-<h2 id="orgdd21073"><span class="section-number-2">1.</span> Foundations</h2>
+      <content:encoded><![CDATA[<div id="outline-container-orgc8fcc9a" class="outline-2">
+<h2 id="orgc8fcc9a"><span class="section-number-2">1.</span> Foundations</h2>
 <div class="outline-text-2" id="text-1">
 <div class="math-prose"><p>
 Let us begin with a brief review of the definitions.
 </p>
 
 </div>
-<section class="math-env math-definition" id="org0314381" aria-labelledby="org0314381-heading">
-<div class="math-heading" id="org0314381-heading">Definition 1 <span class="math-name">— Boundedness</span></div>
+<section class="math-env math-definition" id="org8ce30a4" aria-labelledby="org8ce30a4-heading">
+<div class="math-heading" id="org8ce30a4-heading">Definition 1 <span class="math-name">— Boundedness</span></div>
 <p>
 Let <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>⊆</mo><mi mathvariant="double-struck">R</mi></mrow><annotation encoding="application/x-tex">A \subseteq \mathbb{R}</annotation></semantics></math>. We say that <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi></mrow><annotation encoding="application/x-tex">A</annotation></semantics></math> is <i>bounded above</i> if there exists <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>M</mi><mo>∈</mo><mi mathvariant="double-struck">R</mi></mrow><annotation encoding="application/x-tex">M \in \mathbb{R}</annotation></semantics></math> such that <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>≤</mo><mi>M</mi></mrow><annotation encoding="application/x-tex">a \leq M</annotation></semantics></math> for every <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>∈</mo><mi>A</mi></mrow><annotation encoding="application/x-tex">a \in A</annotation></semantics></math>. Any such <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>M</mi></mrow><annotation encoding="application/x-tex">M</annotation></semantics></math> is called an <i>upper bound</i> of <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi></mrow><annotation encoding="application/x-tex">A</annotation></semantics></math>.
 </p>
@@ -1952,8 +1952,8 @@ In particular, the empty set is bounded: every real number is both an upper boun
 </p>
 
 </div>
-<section class="math-env math-definition" id="orga138ad9" aria-labelledby="orga138ad9-heading">
-<div class="math-heading" id="orga138ad9-heading">Definition 2 <span class="math-name">— Supremum and infimum</span></div>
+<section class="math-env math-definition" id="org25aa435" aria-labelledby="org25aa435-heading">
+<div class="math-heading" id="org25aa435-heading">Definition 2 <span class="math-name">— Supremum and infimum</span></div>
 <p>
 Let <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>⊆</mo><mi mathvariant="double-struck">R</mi></mrow><annotation encoding="application/x-tex">A \subseteq \mathbb{R}</annotation></semantics></math>. A real number <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi></mrow><annotation encoding="application/x-tex">s</annotation></semantics></math> is the <i>supremum</i> (or <i>least upper bound</i>) of <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi></mrow><annotation encoding="application/x-tex">A</annotation></semantics></math>, written <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>=</mo><mi>sup</mi><mo>⁡</mo><mi>A</mi></mrow><annotation encoding="application/x-tex">s = \sup A</annotation></semantics></math>, if:
 </p>
@@ -1992,8 +1992,8 @@ These conventions agree with taking the least upper bound and greatest lower bou
 </p>
 
 </div>
-<section class="math-env math-axiom" id="orgc0b2361" aria-labelledby="orgc0b2361-heading">
-<div class="math-heading" id="orgc0b2361-heading">Axiom 3 <span class="math-name">— Completeness of the real numbers</span></div>
+<section class="math-env math-axiom" id="orgd9cc5b0" aria-labelledby="orgd9cc5b0-heading">
+<div class="math-heading" id="orgd9cc5b0-heading">Axiom 3 <span class="math-name">— Completeness of the real numbers</span></div>
 <p>
 Every nonempty subset of <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="double-struck">R</mi></mrow><annotation encoding="application/x-tex">\mathbb{R}</annotation></semantics></math> that is bounded above has a supremum in <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="double-struck">R</mi></mrow><annotation encoding="application/x-tex">\mathbb{R}</annotation></semantics></math>.
 </p>
@@ -2008,15 +2008,15 @@ The second statement follows from the first by applying it to <math xmlns="http:
 </p>
 
 </div>
-<section class="math-env math-theorem" id="orgfb7a3c1" aria-labelledby="orgfb7a3c1-heading">
-<div class="math-heading" id="orgfb7a3c1-heading">Theorem 4 <span class="math-name">— Archimedean property</span></div>
+<section class="math-env math-theorem" id="orgb232bd6" aria-labelledby="orgb232bd6-heading">
+<div class="math-heading" id="orgb232bd6-heading">Theorem 4 <span class="math-name">— Archimedean property</span></div>
 <p>
 For every <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>∈</mo><mi mathvariant="double-struck">R</mi></mrow><annotation encoding="application/x-tex">x \in \mathbb{R}</annotation></semantics></math>, there exists a positive integer <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi></mrow><annotation encoding="application/x-tex">n</annotation></semantics></math> such that <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>&lt;</mo><mi>n</mi></mrow><annotation encoding="application/x-tex">x \lt  n</annotation></semantics></math>. In other words, the positive integers are not bounded above in <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="double-struck">R</mi></mrow><annotation encoding="application/x-tex">\mathbb{R}</annotation></semantics></math>.
 </p>
 </section>
 
-<section class="math-env math-lemma" id="orgad18e6c" aria-labelledby="orgad18e6c-heading">
-<div class="math-heading" id="orgad18e6c-heading">Lemma 5 <span class="math-name">— Integer bracketing</span></div>
+<section class="math-env math-lemma" id="org101ac97" aria-labelledby="org101ac97-heading">
+<div class="math-heading" id="org101ac97-heading">Lemma 5 <span class="math-name">— Integer bracketing</span></div>
 <p>
 For every <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>∈</mo><mi mathvariant="double-struck">R</mi></mrow><annotation encoding="application/x-tex">x \in \mathbb{R}</annotation></semantics></math>, there exists an integer <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>∈</mo><mi mathvariant="double-struck">Z</mi></mrow><annotation encoding="application/x-tex">n \in \mathbb{Z}</annotation></semantics></math> such that
 </p>
@@ -2035,8 +2035,8 @@ We will not go into further proofs or explanations here; for details, see the <a
 </div>
 </div>
 </div>
-<div id="outline-container-org45294ac" class="outline-2">
-<h2 id="org45294ac"><span class="section-number-2">2.</span> Proof Strategies</h2>
+<div id="outline-container-org003ebf0" class="outline-2">
+<h2 id="org003ebf0"><span class="section-number-2">2.</span> Proof Strategies</h2>
 <div class="outline-text-2" id="text-2">
 <div class="math-prose"><p>
 We now examine in detail how to prove the various properties introduced above.
@@ -2044,16 +2044,16 @@ We now examine in detail how to prove the various properties introduced above.
 
 </div>
 </div>
-<div id="outline-container-orgf4e268e" class="outline-3">
-<h3 id="orgf4e268e"><span class="section-number-3">2.1.</span> Boundedness</h3>
+<div id="outline-container-org65d7f6d" class="outline-3">
+<h3 id="org65d7f6d"><span class="section-number-3">2.1.</span> Boundedness</h3>
 <div class="outline-text-3" id="text-2-1">
 <div class="math-prose"><p>
 To prove boundedness, we find fixed real bounds that work for every element of the set.
 </p>
 
 </div>
-<section class="math-env math-remark" id="orgbd586f0" aria-labelledby="orgbd586f0-heading">
-<div class="math-heading" id="orgbd586f0-heading">Remark 6</div>
+<section class="math-env math-remark" id="orgfbe066a" aria-labelledby="orgfbe066a-heading">
+<div class="math-heading" id="orgfbe066a-heading">Remark 6</div>
 <p>
 Let <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>⊆</mo><mi mathvariant="double-struck">R</mi></mrow><annotation encoding="application/x-tex">A\subseteq\mathbb{R}</annotation></semantics></math>. Then
 </p>
@@ -2074,16 +2074,16 @@ The bounds may depend on the set and its fixed parameters, but must not depend o
 </div>
 </div>
 </div>
-<div id="outline-container-org529071b" class="outline-3">
-<h3 id="org529071b"><span class="section-number-3">2.2.</span> Unboundedness</h3>
+<div id="outline-container-orgd6601f7" class="outline-3">
+<h3 id="orgd6601f7"><span class="section-number-3">2.2.</span> Unboundedness</h3>
 <div class="outline-text-3" id="text-2-2">
 <div class="math-prose"><p>
 First, negating the definitions of boundedness above and below gives the following characterizations.
 </p>
 
 </div>
-<section class="math-env math-remark" id="orgb4e20fe" aria-labelledby="orgb4e20fe-heading">
-<div class="math-heading" id="orgb4e20fe-heading">Remark 7</div>
+<section class="math-env math-remark" id="org3ffe873" aria-labelledby="org3ffe873-heading">
+<div class="math-heading" id="org3ffe873-heading">Remark 7</div>
 <p>
 Let <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>⊆</mo><mi mathvariant="double-struck">R</mi></mrow><annotation encoding="application/x-tex">A \subseteq \mathbb{R}</annotation></semantics></math>. Then
 </p>
@@ -2115,15 +2115,15 @@ Let us illustrate this with a simple example.
 </p>
 
 </div>
-<section class="math-env math-examp" id="org790191f" aria-labelledby="org790191f-heading">
-<div class="math-heading" id="org790191f-heading">Example 8 <span class="math-name">— The real line is unbounded</span></div>
+<section class="math-env math-examp" id="orgd8b4b77" aria-labelledby="orgd8b4b77-heading">
+<div class="math-heading" id="orgd8b4b77-heading">Example 8 <span class="math-name">— The real line is unbounded</span></div>
 <p>
 The set <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>=</mo><mo stretchy="false">{</mo><mi>x</mi><mo>∣</mo><mi>x</mi><mo>∈</mo><mi mathvariant="double-struck">R</mi><mo stretchy="false">}</mo><mo>=</mo><mi mathvariant="double-struck">R</mi></mrow><annotation encoding="application/x-tex">A = \{x \mid x \in \mathbb{R}\} = \mathbb{R}</annotation></semantics></math> is unbounded both above and below.
 </p>
 </section>
 
-<section class="math-env math-proof" id="org54572c6" aria-labelledby="org54572c6-heading">
-<div class="math-heading" id="org54572c6-heading">Proof.</div>
+<section class="math-env math-proof" id="org7deea16" aria-labelledby="org7deea16-heading">
+<div class="math-heading" id="org7deea16-heading">Proof.</div>
 <p>
 Given any <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>M</mi><mo>∈</mo><mi mathvariant="double-struck">R</mi></mrow><annotation encoding="application/x-tex">M \in \mathbb{R}</annotation></semantics></math>, choose <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>=</mo><mi>M</mi><mo>+</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">a = M + 1</annotation></semantics></math>. Then <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>∈</mo><mi>A</mi></mrow><annotation encoding="application/x-tex">a \in A</annotation></semantics></math> and <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>&gt;</mo><mi>M</mi></mrow><annotation encoding="application/x-tex">a &gt; M</annotation></semantics></math>, so <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi></mrow><annotation encoding="application/x-tex">A</annotation></semantics></math> is unbounded above.
 </p>
@@ -2136,16 +2136,16 @@ Similarly, given any <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics
 
 </div>
 </div>
-<div id="outline-container-org716975a" class="outline-3">
-<h3 id="org716975a"><span class="section-number-3">2.3.</span> Identifying a Supremum or Infimum</h3>
+<div id="outline-container-orgb6cb1b7" class="outline-3">
+<h3 id="orgb6cb1b7"><span class="section-number-3">2.3.</span> Identifying a Supremum or Infimum</h3>
 <div class="outline-text-3" id="text-2-3">
 <div class="math-prose"><p>
 To prove that a real number <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi></mrow><annotation encoding="application/x-tex">s</annotation></semantics></math> is the supremum of <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi></mrow><annotation encoding="application/x-tex">A</annotation></semantics></math>, we must show that it is an upper bound and that it is the least upper bound. For the second part, we show that every number strictly smaller than <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi></mrow><annotation encoding="application/x-tex">s</annotation></semantics></math>, written as <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>−</mo><mi>ε</mi></mrow><annotation encoding="application/x-tex">s - \varepsilon</annotation></semantics></math> with <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ε</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\varepsilon &gt; 0</annotation></semantics></math>, fails to be an upper bound.
 </p>
 
 </div>
-<section class="math-env math-remark" id="orgaecc9ce" aria-labelledby="orgaecc9ce-heading">
-<div class="math-heading" id="orgaecc9ce-heading">Remark 9</div>
+<section class="math-env math-remark" id="org98a1326" aria-labelledby="org98a1326-heading">
+<div class="math-heading" id="org98a1326-heading">Remark 9</div>
 <p>
 Let <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>⊆</mo><mi mathvariant="double-struck">R</mi></mrow><annotation encoding="application/x-tex">A \subseteq \mathbb{R}</annotation></semantics></math> and <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo separator="true">,</mo><mi>t</mi><mo>∈</mo><mi mathvariant="double-struck">R</mi></mrow><annotation encoding="application/x-tex">s,t \in \mathbb{R}</annotation></semantics></math>. Then <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>=</mo><mi>sup</mi><mo>⁡</mo><mi>A</mi></mrow><annotation encoding="application/x-tex">s = \sup A</annotation></semantics></math> if and only if both of the following hold:
 </p>
@@ -2187,8 +2187,8 @@ For a supremum, the chosen element must satisfy <math xmlns="http://www.w3.org/1
 </p>
 
 </div>
-<section class="math-env math-examp" id="org7665d9f" aria-labelledby="org7665d9f-heading">
-<div class="math-heading" id="org7665d9f-heading">Example 10 <span class="math-name">— A supremum that is not attained</span></div>
+<section class="math-env math-examp" id="orgeeea7b6" aria-labelledby="orgeeea7b6-heading">
+<div class="math-heading" id="orgeeea7b6-heading">Example 10 <span class="math-name">— A supremum that is not attained</span></div>
 <p>
 Let
 </p>
@@ -2204,8 +2204,8 @@ where <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><m
 </p>
 </section>
 
-<section class="math-env math-proof" id="org0986a43" aria-labelledby="org0986a43-heading">
-<div class="math-heading" id="org0986a43-heading">Proof.</div>
+<section class="math-env math-proof" id="org77d87c4" aria-labelledby="org77d87c4-heading">
+<div class="math-heading" id="org77d87c4-heading">Proof.</div>
 <p>
 First, for every <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x &gt; 0</annotation></semantics></math>, we have <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi mathvariant="normal">/</mi><mi>x</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">1/x &gt; 0</annotation></semantics></math>, so <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><mn>1</mn><mi mathvariant="normal">/</mi><mi>x</mi><mo>&lt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">1 - 1/x \lt  1</annotation></semantics></math>. Thus every <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>∈</mo><mi>A</mi></mrow><annotation encoding="application/x-tex">a \in A</annotation></semantics></math> satisfies <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>≤</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">a \leq 1</annotation></semantics></math>, and <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn></mrow><annotation encoding="application/x-tex">1</annotation></semantics></math> is an upper bound of <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi></mrow><annotation encoding="application/x-tex">A</annotation></semantics></math>.
 </p>
@@ -2246,8 +2246,8 @@ There is also a simpler way to identify a supremum when the proposed upper bound
 </p>
 
 </div>
-<section class="math-env math-theorem" id="orgbe5be52" aria-labelledby="orgbe5be52-heading">
-<div class="math-heading" id="orgbe5be52-heading">Theorem 11 <span class="math-name">— Attained bounds are suprema and infima</span></div>
+<section class="math-env math-theorem" id="orgfd86439" aria-labelledby="orgfd86439-heading">
+<div class="math-heading" id="orgfd86439-heading">Theorem 11 <span class="math-name">— Attained bounds are suprema and infima</span></div>
 <p>
 Let <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>⊆</mo><mi mathvariant="double-struck">R</mi></mrow><annotation encoding="application/x-tex">A \subseteq \mathbb{R}</annotation></semantics></math> and <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo separator="true">,</mo><mi>t</mi><mo>∈</mo><mi mathvariant="double-struck">R</mi></mrow><annotation encoding="application/x-tex">s,t \in \mathbb{R}</annotation></semantics></math>. If <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi></mrow><annotation encoding="application/x-tex">s</annotation></semantics></math> is an upper bound of <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi></mrow><annotation encoding="application/x-tex">A</annotation></semantics></math> and <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>∈</mo><mi>A</mi></mrow><annotation encoding="application/x-tex">s \in A</annotation></semantics></math>, then <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>sup</mi><mo>⁡</mo><mi>A</mi><mo>=</mo><mi>s</mi></mrow><annotation encoding="application/x-tex">\sup A = s</annotation></semantics></math>.
 </p>
@@ -2264,16 +2264,16 @@ The converse does not hold: <math xmlns="http://www.w3.org/1998/Math/MathML"><se
 </div>
 </div>
 </div>
-<div id="outline-container-orgf1c34d9" class="outline-3">
-<h3 id="orgf1c34d9"><span class="section-number-3">2.4.</span> Ruling Out a Candidate Supremum or Infimum</h3>
+<div id="outline-container-org479668f" class="outline-3">
+<h3 id="org479668f"><span class="section-number-3">2.4.</span> Ruling Out a Candidate Supremum or Infimum</h3>
 <div class="outline-text-3" id="text-2-4">
 <div class="math-prose"><p>
 Taking the contrapositives of the necessary conditions in Section 2.3 gives two ways to rule out a proposed supremum or infimum. It is enough for either condition to fail.
 </p>
 
 </div>
-<section class="math-env math-remark" id="org398c0b2" aria-labelledby="org398c0b2-heading">
-<div class="math-heading" id="org398c0b2-heading">Remark 12</div>
+<section class="math-env math-remark" id="org872aa13" aria-labelledby="org872aa13-heading">
+<div class="math-heading" id="org872aa13-heading">Remark 12</div>
 <p>
 Let <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>⊆</mo><mi mathvariant="double-struck">R</mi></mrow><annotation encoding="application/x-tex">A \subseteq \mathbb{R}</annotation></semantics></math> and let <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo separator="true">,</mo><mi>t</mi><mo>∈</mo><mi mathvariant="double-struck">R</mi></mrow><annotation encoding="application/x-tex">s,t \in \mathbb{R}</annotation></semantics></math> be arbitrary. Then <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi></mrow><annotation encoding="application/x-tex">s</annotation></semantics></math> is not the supremum of <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi></mrow><annotation encoding="application/x-tex">A</annotation></semantics></math> if either of the following holds:
 </p>
@@ -2324,8 +2324,8 @@ The dependence has now changed. In Section 2.3, we were given an arbitrary <math
 </p>
 
 </div>
-<section class="math-env math-examp" id="orgb73bb8d" aria-labelledby="orgb73bb8d-heading">
-<div class="math-heading" id="orgb73bb8d-heading">Example 13 <span class="math-name">— Constructing a cube root using completeness</span></div>
+<section class="math-env math-examp" id="org3d02c23" aria-labelledby="org3d02c23-heading">
+<div class="math-heading" id="org3d02c23-heading">Example 13 <span class="math-name">— Constructing a cube root using completeness</span></div>
 <p>
 Let
 </p>
@@ -2341,8 +2341,8 @@ Then <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi
 </p>
 </section>
 
-<section class="math-env math-proof" id="org1b13781" aria-labelledby="org1b13781-heading">
-<div class="math-heading" id="org1b13781-heading">Proof.</div>
+<section class="math-env math-proof" id="org44f2efe" aria-labelledby="org44f2efe-heading">
+<div class="math-heading" id="org44f2efe-heading">Proof.</div>
 <p>
 Since <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>∈</mo><mi>A</mi></mrow><annotation encoding="application/x-tex">1 \in A</annotation></semantics></math> and <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn></mrow><annotation encoding="application/x-tex">2</annotation></semantics></math> is an upper bound of <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi></mrow><annotation encoding="application/x-tex">A</annotation></semantics></math>, completeness gives <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>=</mo><mi>sup</mi><mo>⁡</mo><mi>A</mi><mo>∈</mo><mi mathvariant="double-struck">R</mi></mrow><annotation encoding="application/x-tex">s = \sup A \in \mathbb{R}</annotation></semantics></math>. Moreover, <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>≤</mo><mi>s</mi><mo>≤</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">1 \leq s \leq 2</annotation></semantics></math>, so <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">s &gt; 0</annotation></semantics></math>.
 </p>
@@ -2416,11 +2416,11 @@ For now, we have simply stated suitable choices of <math xmlns="http://www.w3.or
 </div>
 </div>
 </div>
-<div id="outline-container-orge7eeccc" class="outline-3">
-<h3 id="orge7eeccc"><span class="section-number-3">2.5.</span> Using Known Suprema and Infima</h3>
+<div id="outline-container-org9b40b74" class="outline-3">
+<h3 id="org9b40b74"><span class="section-number-3">2.5.</span> Using Known Suprema and Infima</h3>
 <div class="outline-text-3" id="text-2-5">
-<section class="math-env math-corollary" id="orgcbd8b0c" aria-labelledby="orgcbd8b0c-heading">
-<div class="math-heading" id="orgcbd8b0c-heading">Corollary 14 <span class="math-name">— Approximating suprema and infima by elements of the set</span></div>
+<section class="math-env math-corollary" id="org0bbd39e" aria-labelledby="org0bbd39e-heading">
+<div class="math-heading" id="org0bbd39e-heading">Corollary 14 <span class="math-name">— Approximating suprema and infima by elements of the set</span></div>
 <p>
 Let <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>⊆</mo><mi mathvariant="double-struck">R</mi></mrow><annotation encoding="application/x-tex">A \subseteq \mathbb{R}</annotation></semantics></math> and <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo separator="true">,</mo><mi>t</mi><mo>∈</mo><mi mathvariant="double-struck">R</mi></mrow><annotation encoding="application/x-tex">s,t \in \mathbb{R}</annotation></semantics></math>.
 </p>
@@ -2462,8 +2462,8 @@ Once we know that <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><m
 </p>
 
 </div>
-<section class="math-env math-examp" id="orgeaecc48" aria-labelledby="orgeaecc48-heading">
-<div class="math-heading" id="orgeaecc48-heading">Example 15 <span class="math-name">— The supremum of a reciprocal set</span></div>
+<section class="math-env math-examp" id="org38e5e8a" aria-labelledby="org38e5e8a-heading">
+<div class="math-heading" id="org38e5e8a-heading">Example 15 <span class="math-name">— The supremum of a reciprocal set</span></div>
 <p>
 Let <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">∅</mi><mo mathvariant="normal">≠</mo><mi>A</mi><mo>⊆</mo><msub><mi mathvariant="double-struck">R</mi><mo lspace="0em" rspace="0em">+</mo></msub></mrow><annotation encoding="application/x-tex">\varnothing \neq A \subseteq \mathbb{R}_{+}</annotation></semantics></math> and define
 </p>
@@ -2479,8 +2479,8 @@ If <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><
 </p>
 </section>
 
-<section class="math-env math-proof" id="orgf75217e" aria-labelledby="orgf75217e-heading">
-<div class="math-heading" id="orgf75217e-heading">Proof.</div>
+<section class="math-env math-proof" id="orgf6ea90b" aria-labelledby="orgf6ea90b-heading">
+<div class="math-heading" id="orgf6ea90b-heading">Proof.</div>
 <p>
 Since <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>⊆</mo><mo stretchy="false">(</mo><mn>0</mn><mo separator="true">,</mo><mi mathvariant="normal">∞</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">A \subseteq (0,\infty)</annotation></semantics></math>, we have <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">t \geq 0</annotation></semantics></math>. Together with <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo mathvariant="normal">≠</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">t \neq 0</annotation></semantics></math>, this gives <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">t &gt; 0</annotation></semantics></math>.
 </p>
@@ -2521,8 +2521,8 @@ Therefore <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>
 
 </div>
 </div>
-<div id="outline-container-org1cde46a" class="outline-3">
-<h3 id="org1cde46a"><span class="section-number-3">2.6.</span> Summary</h3>
+<div id="outline-container-org1090caf" class="outline-3">
+<h3 id="org1090caf"><span class="section-number-3">2.6.</span> Summary</h3>
 <div class="outline-text-3" id="text-2-6">
 <div class="math-prose"><p>
 The following table summarizes the logical goals and the order in which we choose the quantities involved. In the last two rows, the supremum or infimum is already known, so the displayed statement is available for use in a proof.
@@ -2548,67 +2548,67 @@ The following table summarizes the logical goals and the order in which we choos
 </thead>
 <tbody>
 <tr>
-<td class="org-left"><a class="math-ref" href="#orgbd586f0">Bounded above</a></td>
+<td class="org-left"><a class="math-ref" href="#orgfbe066a">Bounded above</a></td>
 <td class="org-left"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">∃</mi><mi>M</mi><mo>∈</mo><mi mathvariant="double-struck">R</mi><mtext>  </mtext><mi mathvariant="normal">∀</mi><mi>a</mi><mo>∈</mo><mi>A</mi><mo separator="true">,</mo><mtext>  </mtext><mi>a</mi><mo>≤</mo><mi>M</mi></mrow><annotation encoding="application/x-tex">\exists M\in\mathbb{R}\;\forall a\in A,\;a\leq M</annotation></semantics></math></td>
 <td class="org-left">Choose a fixed <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>M</mi></mrow><annotation encoding="application/x-tex">M</annotation></semantics></math> independent of <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi></mrow><annotation encoding="application/x-tex">a</annotation></semantics></math>, then verify the inequality for every <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>∈</mo><mi>A</mi></mrow><annotation encoding="application/x-tex">a\in A</annotation></semantics></math>.</td>
 </tr>
 
 <tr>
-<td class="org-left"><a class="math-ref" href="#orgbd586f0">Bounded below</a></td>
+<td class="org-left"><a class="math-ref" href="#orgfbe066a">Bounded below</a></td>
 <td class="org-left"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">∃</mi><mi>m</mi><mo>∈</mo><mi mathvariant="double-struck">R</mi><mtext>  </mtext><mi mathvariant="normal">∀</mi><mi>a</mi><mo>∈</mo><mi>A</mi><mo separator="true">,</mo><mtext>  </mtext><mi>m</mi><mo>≤</mo><mi>a</mi></mrow><annotation encoding="application/x-tex">\exists m\in\mathbb{R}\;\forall a\in A,\;m\leq a</annotation></semantics></math></td>
 <td class="org-left">Choose a fixed <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>m</mi></mrow><annotation encoding="application/x-tex">m</annotation></semantics></math> independent of <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi></mrow><annotation encoding="application/x-tex">a</annotation></semantics></math>, then verify the inequality for every <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>∈</mo><mi>A</mi></mrow><annotation encoding="application/x-tex">a\in A</annotation></semantics></math>.</td>
 </tr>
 
 <tr>
-<td class="org-left"><a class="math-ref" href="#orgbd586f0">Bounded</a></td>
+<td class="org-left"><a class="math-ref" href="#orgfbe066a">Bounded</a></td>
 <td class="org-left"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">∃</mi><mi>m</mi><mo separator="true">,</mo><mi>M</mi><mo>∈</mo><mi mathvariant="double-struck">R</mi><mtext>  </mtext><mi mathvariant="normal">∀</mi><mi>a</mi><mo>∈</mo><mi>A</mi><mo separator="true">,</mo><mtext>  </mtext><mi>m</mi><mo>≤</mo><mi>a</mi><mo>≤</mo><mi>M</mi></mrow><annotation encoding="application/x-tex">\exists m,M\in\mathbb{R}\;\forall a\in A,\;m\leq a\leq M</annotation></semantics></math></td>
 <td class="org-left">Choose fixed bounds <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>m</mi><mo separator="true">,</mo><mi>M</mi></mrow><annotation encoding="application/x-tex">m,M</annotation></semantics></math> independent of <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi></mrow><annotation encoding="application/x-tex">a</annotation></semantics></math>, then verify both inequalities for every <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>∈</mo><mi>A</mi></mrow><annotation encoding="application/x-tex">a\in A</annotation></semantics></math>.</td>
 </tr>
 
 <tr>
-<td class="org-left"><a class="math-ref" href="#orgb4e20fe">Unbounded above</a></td>
+<td class="org-left"><a class="math-ref" href="#org3ffe873">Unbounded above</a></td>
 <td class="org-left"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">∀</mi><mi>M</mi><mo>∈</mo><mi mathvariant="double-struck">R</mi><mtext>  </mtext><mi mathvariant="normal">∃</mi><mi>a</mi><mo>∈</mo><mi>A</mi><mo separator="true">,</mo><mtext>  </mtext><mi>a</mi><mo>&gt;</mo><mi>M</mi></mrow><annotation encoding="application/x-tex">\forall M \in \mathbb{R}\; \exists a \in A,\; a &gt; M</annotation></semantics></math></td>
 <td class="org-left">Given <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>M</mi></mrow><annotation encoding="application/x-tex">M</annotation></semantics></math>, choose <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi></mrow><annotation encoding="application/x-tex">a</annotation></semantics></math> in terms of <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>M</mi></mrow><annotation encoding="application/x-tex">M</annotation></semantics></math>.</td>
 </tr>
 
 <tr>
-<td class="org-left"><a class="math-ref" href="#orgb4e20fe">Unbounded below</a></td>
+<td class="org-left"><a class="math-ref" href="#org3ffe873">Unbounded below</a></td>
 <td class="org-left"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">∀</mi><mi>m</mi><mo>∈</mo><mi mathvariant="double-struck">R</mi><mtext>  </mtext><mi mathvariant="normal">∃</mi><mi>a</mi><mo>∈</mo><mi>A</mi><mo separator="true">,</mo><mtext>  </mtext><mi>a</mi><mo>&lt;</mo><mi>m</mi></mrow><annotation encoding="application/x-tex">\forall m \in \mathbb{R}\; \exists a \in A,\; a \lt  m</annotation></semantics></math></td>
 <td class="org-left">Given <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>m</mi></mrow><annotation encoding="application/x-tex">m</annotation></semantics></math>, choose <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi></mrow><annotation encoding="application/x-tex">a</annotation></semantics></math> in terms of <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>m</mi></mrow><annotation encoding="application/x-tex">m</annotation></semantics></math>.</td>
 </tr>
 
 <tr>
-<td class="org-left"><a class="math-ref" href="#orgaecc9ce">Proving a supremum</a></td>
+<td class="org-left"><a class="math-ref" href="#org98a1326">Proving a supremum</a></td>
 <td class="org-left"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">(</mo><mi mathvariant="normal">∀</mi><mi>a</mi><mo>∈</mo><mi>A</mi><mo separator="true">,</mo><mtext>  </mtext><mi>a</mi><mo>≤</mo><mi>s</mi><mo stretchy="false">)</mo><mo>∧</mo><mo stretchy="false">(</mo><mi mathvariant="normal">∀</mi><mi>ε</mi><mo>&gt;</mo><mn>0</mn><mtext>  </mtext><mi mathvariant="normal">∃</mi><mi>a</mi><mo>∈</mo><mi>A</mi><mo separator="true">,</mo><mtext>  </mtext><mi>s</mi><mo>−</mo><mi>ε</mi><mo>&lt;</mo><mi>a</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(\forall a \in A,\; a \leq s) \land (\forall \varepsilon &gt; 0\; \exists a \in A,\; s-\varepsilon \lt  a)</annotation></semantics></math></td>
 <td class="org-left">Fix <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi></mrow><annotation encoding="application/x-tex">s</annotation></semantics></math>. Check the bound for arbitrary <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi></mrow><annotation encoding="application/x-tex">a</annotation></semantics></math>; then, given <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ε</mi></mrow><annotation encoding="application/x-tex">\varepsilon</annotation></semantics></math>, choose <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi></mrow><annotation encoding="application/x-tex">a</annotation></semantics></math> in terms of <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ε</mi></mrow><annotation encoding="application/x-tex">\varepsilon</annotation></semantics></math> and <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi></mrow><annotation encoding="application/x-tex">s</annotation></semantics></math>.</td>
 </tr>
 
 <tr>
-<td class="org-left"><a class="math-ref" href="#orgaecc9ce">Proving an infimum</a></td>
+<td class="org-left"><a class="math-ref" href="#org98a1326">Proving an infimum</a></td>
 <td class="org-left"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">(</mo><mi mathvariant="normal">∀</mi><mi>a</mi><mo>∈</mo><mi>A</mi><mo separator="true">,</mo><mtext>  </mtext><mi>t</mi><mo>≤</mo><mi>a</mi><mo stretchy="false">)</mo><mo>∧</mo><mo stretchy="false">(</mo><mi mathvariant="normal">∀</mi><mi>ε</mi><mo>&gt;</mo><mn>0</mn><mtext>  </mtext><mi mathvariant="normal">∃</mi><mi>a</mi><mo>∈</mo><mi>A</mi><mo separator="true">,</mo><mtext>  </mtext><mi>a</mi><mo>&lt;</mo><mi>t</mi><mo>+</mo><mi>ε</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(\forall a \in A,\; t \leq a) \land (\forall \varepsilon &gt; 0\; \exists a \in A,\; a \lt  t+\varepsilon)</annotation></semantics></math></td>
 <td class="org-left">Fix <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi></mrow><annotation encoding="application/x-tex">t</annotation></semantics></math>. Check the bound for arbitrary <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi></mrow><annotation encoding="application/x-tex">a</annotation></semantics></math>; then, given <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ε</mi></mrow><annotation encoding="application/x-tex">\varepsilon</annotation></semantics></math>, choose <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi></mrow><annotation encoding="application/x-tex">a</annotation></semantics></math> in terms of <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ε</mi></mrow><annotation encoding="application/x-tex">\varepsilon</annotation></semantics></math> and <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi></mrow><annotation encoding="application/x-tex">t</annotation></semantics></math>.</td>
 </tr>
 
 <tr>
-<td class="org-left"><a class="math-ref" href="#org398c0b2">Disproving a supremum</a></td>
+<td class="org-left"><a class="math-ref" href="#org872aa13">Disproving a supremum</a></td>
 <td class="org-left"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">(</mo><mi mathvariant="normal">∃</mi><mi>ε</mi><mo>&gt;</mo><mn>0</mn><mo separator="true">,</mo><mtext>  </mtext><mi>s</mi><mo>+</mo><mi>ε</mi><mo>∈</mo><mi>A</mi><mo stretchy="false">)</mo><mo>∨</mo><mo stretchy="false">(</mo><mi mathvariant="normal">∃</mi><mi>ε</mi><mo>&gt;</mo><mn>0</mn><mtext>  </mtext><mi mathvariant="normal">∀</mi><mi>a</mi><mo>∈</mo><mi>A</mi><mo separator="true">,</mo><mtext>  </mtext><mi>a</mi><mo>≤</mo><mi>s</mi><mo>−</mo><mi>ε</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(\exists \varepsilon &gt; 0,\; s+\varepsilon \in A) \lor (\exists \varepsilon &gt; 0\; \forall a \in A,\; a \leq s-\varepsilon)</annotation></semantics></math></td>
 <td class="org-left">Fix <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi></mrow><annotation encoding="application/x-tex">s</annotation></semantics></math> and choose a suitable <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ε</mi></mrow><annotation encoding="application/x-tex">\varepsilon</annotation></semantics></math> in terms of <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi></mrow><annotation encoding="application/x-tex">s</annotation></semantics></math>. In the second alternative, the same <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ε</mi></mrow><annotation encoding="application/x-tex">\varepsilon</annotation></semantics></math> must work for every <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi></mrow><annotation encoding="application/x-tex">a</annotation></semantics></math>.</td>
 </tr>
 
 <tr>
-<td class="org-left"><a class="math-ref" href="#org398c0b2">Disproving an infimum</a></td>
+<td class="org-left"><a class="math-ref" href="#org872aa13">Disproving an infimum</a></td>
 <td class="org-left"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">(</mo><mi mathvariant="normal">∃</mi><mi>ε</mi><mo>&gt;</mo><mn>0</mn><mo separator="true">,</mo><mtext>  </mtext><mi>t</mi><mo>−</mo><mi>ε</mi><mo>∈</mo><mi>A</mi><mo stretchy="false">)</mo><mo>∨</mo><mo stretchy="false">(</mo><mi mathvariant="normal">∃</mi><mi>ε</mi><mo>&gt;</mo><mn>0</mn><mtext>  </mtext><mi mathvariant="normal">∀</mi><mi>a</mi><mo>∈</mo><mi>A</mi><mo separator="true">,</mo><mtext>  </mtext><mi>t</mi><mo>+</mo><mi>ε</mi><mo>≤</mo><mi>a</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(\exists \varepsilon &gt; 0,\; t-\varepsilon \in A) \lor (\exists \varepsilon &gt; 0\; \forall a \in A,\; t+\varepsilon \leq a)</annotation></semantics></math></td>
 <td class="org-left">Fix <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi></mrow><annotation encoding="application/x-tex">t</annotation></semantics></math> and choose a suitable <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ε</mi></mrow><annotation encoding="application/x-tex">\varepsilon</annotation></semantics></math> in terms of <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi></mrow><annotation encoding="application/x-tex">t</annotation></semantics></math>. In the second alternative, the same <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ε</mi></mrow><annotation encoding="application/x-tex">\varepsilon</annotation></semantics></math> must work for every <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi></mrow><annotation encoding="application/x-tex">a</annotation></semantics></math>.</td>
 </tr>
 
 <tr>
-<td class="org-left"><a class="math-ref" href="#orgcbd8b0c">Using a known supremum</a></td>
+<td class="org-left"><a class="math-ref" href="#org0bbd39e">Using a known supremum</a></td>
 <td class="org-left"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>=</mo><mi>sup</mi><mo>⁡</mo><mi>A</mi><mtext>  </mtext><mo>⟹</mo><mtext>  </mtext><mi mathvariant="normal">∀</mi><mi>ε</mi><mo>&gt;</mo><mn>0</mn><mtext>  </mtext><mi mathvariant="normal">∃</mi><mi>x</mi><mo>∈</mo><mi>A</mi><mo separator="true">,</mo><mtext>  </mtext><mi>s</mi><mo>−</mo><mi>ε</mi><mo>&lt;</mo><mi>x</mi><mo>≤</mo><mi>s</mi></mrow><annotation encoding="application/x-tex">s=\sup A \implies \forall \varepsilon &gt; 0\; \exists x \in A,\; s-\varepsilon \lt  x \leq s</annotation></semantics></math></td>
 <td class="org-left">Choose a positive tolerance <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ε</mi></mrow><annotation encoding="application/x-tex">\varepsilon</annotation></semantics></math>; the corollary supplies <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi></mrow><annotation encoding="application/x-tex">x</annotation></semantics></math> depending on it.</td>
 </tr>
 
 <tr>
-<td class="org-left"><a class="math-ref" href="#orgcbd8b0c">Using a known infimum</a></td>
+<td class="org-left"><a class="math-ref" href="#org0bbd39e">Using a known infimum</a></td>
 <td class="org-left"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>=</mo><mi>inf</mi><mo>⁡</mo><mi>A</mi><mtext>  </mtext><mo>⟹</mo><mtext>  </mtext><mi mathvariant="normal">∀</mi><mi>ε</mi><mo>&gt;</mo><mn>0</mn><mtext>  </mtext><mi mathvariant="normal">∃</mi><mi>x</mi><mo>∈</mo><mi>A</mi><mo separator="true">,</mo><mtext>  </mtext><mi>t</mi><mo>≤</mo><mi>x</mi><mo>&lt;</mo><mi>t</mi><mo>+</mo><mi>ε</mi></mrow><annotation encoding="application/x-tex">t=\inf A \implies \forall \varepsilon &gt; 0\; \exists x \in A,\; t \leq x \lt  t+\varepsilon</annotation></semantics></math></td>
 <td class="org-left">Choose a positive tolerance <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ε</mi></mrow><annotation encoding="application/x-tex">\varepsilon</annotation></semantics></math>; the corollary supplies <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi></mrow><annotation encoding="application/x-tex">x</annotation></semantics></math> depending on it.</td>
 </tr>
@@ -2619,8 +2619,8 @@ The following table summarizes the logical goals and the order in which we choos
 </div>
 </div>
 </div>
-<div id="outline-container-orgc0effc7" class="outline-2">
-<h2 id="orgc0effc7"><span class="section-number-2">3.</span> Finding Suitable Choices</h2>
+<div id="outline-container-org2d071cf" class="outline-2">
+<h2 id="org2d071cf"><span class="section-number-2">3.</span> Finding Suitable Choices</h2>
 <div class="outline-text-2" id="text-3">
 <div class="math-prose"><p>
 We now systematically collect some useful techniques for solving the inequalities that arise in these proofs.
@@ -2628,8 +2628,8 @@ We now systematically collect some useful techniques for solving the inequalitie
 
 </div>
 </div>
-<div id="outline-container-org9d7e37a" class="outline-3">
-<h3 id="org9d7e37a"><span class="section-number-3">3.1.</span> Bounding Expressions</h3>
+<div id="outline-container-org97bf4b5" class="outline-3">
+<h3 id="org97bf4b5"><span class="section-number-3">3.1.</span> Bounding Expressions</h3>
 <div class="outline-text-3" id="text-3-1">
 <div class="math-prose"><p>
 Our goal is to find a choice that satisfies the required inequality, rather than to determine every possible solution. We can therefore replace the original inequality with a stronger, simpler condition: any solution of that condition will also solve the original problem. This is why estimates are useful even when they are not sharp.
@@ -2676,7 +2676,7 @@ A useful way to remember the direction is: <i>to prove it is large, make it smal
 
 </div>
 <div class="math-prose"><p>
-Let us return to <a class="math-ref" href="#orgb73bb8d">the cube-root example</a> and work backwards from the desired inequality. Suppose that <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>s</mi><mn>3</mn></msup><mo>&gt;</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">s^3 &gt; 2</annotation></semantics></math>. We want to choose <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ε</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\varepsilon &gt; 0</annotation></semantics></math> so that
+Let us return to <a class="math-ref" href="#org3d02c23">the cube-root example</a> and work backwards from the desired inequality. Suppose that <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>s</mi><mn>3</mn></msup><mo>&gt;</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">s^3 &gt; 2</annotation></semantics></math>. We want to choose <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ε</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\varepsilon &gt; 0</annotation></semantics></math> so that
 </p>
 
 </div>
@@ -2721,8 +2721,8 @@ If even this larger expression lies below the gap, the original expression does 
 </div>
 </div>
 </div>
-<div id="outline-container-org4634d73" class="outline-3">
-<h3 id="org4634d73"><span class="section-number-3">3.2.</span> Auxiliary Constraints</h3>
+<div id="outline-container-org0884c8a" class="outline-3">
+<h3 id="org0884c8a"><span class="section-number-3">3.2.</span> Auxiliary Constraints</h3>
 <div class="outline-text-3" id="text-3-2">
 <div class="math-prose"><p>
 Returning to the inequality
@@ -2920,8 +2920,8 @@ The following table collects some common auxiliary constraints. Throughout, we a
 </div>
 </div>
 </div>
-<div id="outline-container-orgaccec77" class="outline-3">
-<h3 id="orgaccec77"><span class="section-number-3">3.3.</span> Choosing a Solution</h3>
+<div id="outline-container-orgce726f1" class="outline-3">
+<h3 id="orgce726f1"><span class="section-number-3">3.3.</span> Choosing a Solution</h3>
 <div class="outline-text-3" id="text-3-3">
 <div class="math-prose"><p>
 Once we have listed all the constraints, how do we choose a value satisfying them simultaneously? For finitely many real bounds <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>a</mi><mn>1</mn></msub><mo separator="true">,</mo><mo>…</mo><mo separator="true">,</mo><msub><mi>a</mi><mi>n</mi></msub></mrow><annotation encoding="application/x-tex">a_1,\ldots,a_n</annotation></semantics></math> and <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>b</mi><mn>1</mn></msub><mo separator="true">,</mo><mo>…</mo><mo separator="true">,</mo><msub><mi>b</mi><mi>n</mi></msub></mrow><annotation encoding="application/x-tex">b_1,\ldots,b_n</annotation></semantics></math>, where <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi></mrow><annotation encoding="application/x-tex">n</annotation></semantics></math> is a positive integer, maxima and minima provide explicit choices.
@@ -2978,7 +2978,7 @@ Some constraints specify the set to which a chosen value must belong. Let <math 
 
 </div>
 <div class="math-prose"><p>
-For integer constraints, <a class="math-ref" href="#orgad18e6c">the integer-bracketing lemma</a> gives an integer <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi></mrow><annotation encoding="application/x-tex">k</annotation></semantics></math> with <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>−</mo><mn>1</mn><mo>≤</mo><mi>x</mi><mo>&lt;</mo><mi>k</mi></mrow><annotation encoding="application/x-tex">k-1\leq x\lt k</annotation></semantics></math>. Thus <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi></mrow><annotation encoding="application/x-tex">k</annotation></semantics></math> lies strictly above <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi></mrow><annotation encoding="application/x-tex">x</annotation></semantics></math>, while <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">k-2</annotation></semantics></math> lies strictly below it. For positive integers above <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi></mrow><annotation encoding="application/x-tex">x</annotation></semantics></math>, we can instead apply <a class="math-ref" href="#orgfb7a3c1">the Archimedean property</a> directly.
+For integer constraints, <a class="math-ref" href="#org101ac97">the integer-bracketing lemma</a> gives an integer <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi></mrow><annotation encoding="application/x-tex">k</annotation></semantics></math> with <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>−</mo><mn>1</mn><mo>≤</mo><mi>x</mi><mo>&lt;</mo><mi>k</mi></mrow><annotation encoding="application/x-tex">k-1\leq x\lt k</annotation></semantics></math>. Thus <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi></mrow><annotation encoding="application/x-tex">k</annotation></semantics></math> lies strictly above <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi></mrow><annotation encoding="application/x-tex">x</annotation></semantics></math>, while <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">k-2</annotation></semantics></math> lies strictly below it. For positive integers above <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi></mrow><annotation encoding="application/x-tex">x</annotation></semantics></math>, we can instead apply <a class="math-ref" href="#orgb232bd6">the Archimedean property</a> directly.
 </p>
 
 </div>
@@ -3064,17 +3064,17 @@ Integer constraints behave differently: a prescribed short interval may contain 
 <h2>Table of Contents</h2>
 <div id="text-table-of-contents" role="doc-toc">
 <ul>
-<li><a href="#org870d8fa">Mathematical environments</a></li>
-<li><a href="#orge038283">Cross-references</a></li>
-<li><a href="#org42a49b4">Equations</a></li>
-<li><a href="#org63090f5">Table</a></li>
-<li><a href="#orgcdcbdf8">Basic formatting</a></li>
-<li><a href="#org5e4add4">Proposition</a></li>
-<li><a href="#org243176e">Matrices</a></li>
-<li><a href="#org3e86fa4">Source code</a>
+<li><a href="#orged666b9">Mathematical environments</a></li>
+<li><a href="#orga9b4076">Cross-references</a></li>
+<li><a href="#org7d6c1d7">Equations</a></li>
+<li><a href="#org1b17959">Table</a></li>
+<li><a href="#orgdfe45bd">Basic formatting</a></li>
+<li><a href="#org0cc3420">Proposition</a></li>
+<li><a href="#org2682f22">Matrices</a></li>
+<li><a href="#org9289115">Source code</a>
 <ul>
-<li><a href="#org06ac3c8">Python</a></li>
-<li><a href="#org04ed0b4">Emacs Lisp</a></li>
+<li><a href="#orge60048e">Python</a></li>
+<li><a href="#org1603c03">Emacs Lisp</a></li>
 </ul>
 </li>
 </ul>
@@ -3085,25 +3085,25 @@ This page is kept as a small rendering test for the blog.
 </p>
 
 </div>
-<div id="outline-container-org870d8fa" class="outline-2">
-<h2 id="org870d8fa">Mathematical environments</h2>
-<div class="outline-text-2" id="text-org870d8fa">
-<section class="math-env math-definition" id="org3e0ddb3" aria-labelledby="org3e0ddb3-heading">
-<div class="math-heading" id="org3e0ddb3-heading">Definition 1 <span class="math-name">— Upper bound</span></div>
+<div id="outline-container-orged666b9" class="outline-2">
+<h2 id="orged666b9">Mathematical environments</h2>
+<div class="outline-text-2" id="text-orged666b9">
+<section class="math-env math-definition" id="orgc99f816" aria-labelledby="orgc99f816-heading">
+<div class="math-heading" id="orgc99f816-heading">Definition 1 <span class="math-name">— Upper bound</span></div>
 <p>
 Let <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>⊆</mo><mi mathvariant="double-struck">R</mi></mrow><annotation encoding="application/x-tex">A \subseteq \mathbb{R}</annotation></semantics></math>. A number <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>M</mi><mo>∈</mo><mi mathvariant="double-struck">R</mi></mrow><annotation encoding="application/x-tex">M \in \mathbb{R}</annotation></semantics></math> is an upper bound of <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi></mrow><annotation encoding="application/x-tex">A</annotation></semantics></math> if <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>≤</mo><mi>M</mi></mrow><annotation encoding="application/x-tex">x \leq M</annotation></semantics></math> for every <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>∈</mo><mi>A</mi></mrow><annotation encoding="application/x-tex">x \in A</annotation></semantics></math>.
 </p>
 </section>
 
-<section class="math-env math-axiom" id="org35e3817" aria-labelledby="org35e3817-heading">
-<div class="math-heading" id="org35e3817-heading">Axiom 2 <span class="math-name">— Completeness</span></div>
+<section class="math-env math-axiom" id="org0cd8f44" aria-labelledby="org0cd8f44-heading">
+<div class="math-heading" id="org0cd8f44-heading">Axiom 2 <span class="math-name">— Completeness</span></div>
 <p>
 Every nonempty subset of <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="double-struck">R</mi></mrow><annotation encoding="application/x-tex">\mathbb{R}</annotation></semantics></math> that is bounded above has a supremum in <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="double-struck">R</mi></mrow><annotation encoding="application/x-tex">\mathbb{R}</annotation></semantics></math>.
 </p>
 </section>
 
-<section class="math-env math-lemma" id="org9653c4e" aria-labelledby="org9653c4e-heading">
-<div class="math-heading" id="org9653c4e-heading">Lemma 3 <span class="math-name">— Approximation from below</span></div>
+<section class="math-env math-lemma" id="org376d899" aria-labelledby="org376d899-heading">
+<div class="math-heading" id="org376d899-heading">Lemma 3 <span class="math-name">— Approximation from below</span></div>
 <p>
 If <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>=</mo><mi>sup</mi><mo>⁡</mo><mi>A</mi></mrow><annotation encoding="application/x-tex">s = \sup A</annotation></semantics></math>, then for every <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ε</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\varepsilon &gt; 0</annotation></semantics></math> there exists <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>∈</mo><mi>A</mi></mrow><annotation encoding="application/x-tex">a \in A</annotation></semantics></math> such that
 </p>
@@ -3115,30 +3115,30 @@ s - \varepsilon &lt; a \leq s.
 </p>
 </section>
 
-<section class="math-env math-theorem" id="org668bd0d" aria-labelledby="org668bd0d-heading">
-<div class="math-heading" id="org668bd0d-heading">Theorem 4 <span class="math-name">— Uniqueness of the supremum</span></div>
+<section class="math-env math-theorem" id="org627925e" aria-labelledby="org627925e-heading">
+<div class="math-heading" id="org627925e-heading">Theorem 4 <span class="math-name">— Uniqueness of the supremum</span></div>
 <p>
 A nonempty subset of <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="double-struck">R</mi></mrow><annotation encoding="application/x-tex">\mathbb{R}</annotation></semantics></math> has at most one supremum.
 </p>
 </section>
 
-<section class="math-env math-proof" id="org7661612" aria-labelledby="org7661612-heading">
-<div class="math-heading" id="org7661612-heading">Proof.</div>
+<section class="math-env math-proof" id="orgcd7060c" aria-labelledby="orgcd7060c-heading">
+<div class="math-heading" id="orgcd7060c-heading">Proof.</div>
 <p>
 Suppose <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi></mrow><annotation encoding="application/x-tex">s</annotation></semantics></math> and <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi></mrow><annotation encoding="application/x-tex">t</annotation></semantics></math> are both suprema of <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi></mrow><annotation encoding="application/x-tex">A</annotation></semantics></math>. Since <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi></mrow><annotation encoding="application/x-tex">t</annotation></semantics></math> is an upper bound and <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi></mrow><annotation encoding="application/x-tex">s</annotation></semantics></math> is the least upper bound, <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>≤</mo><mi>t</mi></mrow><annotation encoding="application/x-tex">s \leq t</annotation></semantics></math>. Similarly, <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>≤</mo><mi>s</mi></mrow><annotation encoding="application/x-tex">t \leq s</annotation></semantics></math>. Therefore <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>=</mo><mi>t</mi></mrow><annotation encoding="application/x-tex">s = t</annotation></semantics></math>.
 </p>
 <span class="math-qed" aria-label="End of proof">□</span>
 </section>
 
-<section class="math-env math-corollary" id="org13635a6" aria-labelledby="org13635a6-heading">
-<div class="math-heading" id="org13635a6-heading">Corollary 5</div>
+<section class="math-env math-corollary" id="org193a1f3" aria-labelledby="org193a1f3-heading">
+<div class="math-heading" id="org193a1f3-heading">Corollary 5</div>
 <p>
 If <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi></mrow><annotation encoding="application/x-tex">A</annotation></semantics></math> has a maximum <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>m</mi></mrow><annotation encoding="application/x-tex">m</annotation></semantics></math>, then <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>sup</mi><mo>⁡</mo><mi>A</mi><mo>=</mo><mi>m</mi></mrow><annotation encoding="application/x-tex">\sup A = m</annotation></semantics></math>.
 </p>
 </section>
 
-<section class="math-env math-examp" id="org58c9049" aria-labelledby="org58c9049-heading">
-<div class="math-heading" id="org58c9049-heading">Example 6 <span class="math-name">— A supremum without a maximum</span></div>
+<section class="math-env math-examp" id="orgbbcf668" aria-labelledby="orgbbcf668-heading">
+<div class="math-heading" id="orgbbcf668-heading">Example 6 <span class="math-name">— A supremum without a maximum</span></div>
 <p>
 Let <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>=</mo><mo stretchy="false">(</mo><mn>0</mn><mo separator="true">,</mo><mn>1</mn><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">A = (0,1)</annotation></semantics></math>. Then <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>sup</mi><mo>⁡</mo><mi>A</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\sup A = 1</annotation></semantics></math>, but <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi></mrow><annotation encoding="application/x-tex">A</annotation></semantics></math> has no maximum because <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo mathvariant="normal">∉</mo><mi>A</mi></mrow><annotation encoding="application/x-tex">1 \notin A</annotation></semantics></math>.
 </p>
@@ -3148,8 +3148,8 @@ For every <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>
 </p>
 </section>
 
-<section class="math-env math-remark" id="org8a17ec8" aria-labelledby="org8a17ec8-heading">
-<div class="math-heading" id="org8a17ec8-heading">Remark 7 <span class="math-name">— Supremum versus maximum</span></div>
+<section class="math-env math-remark" id="orgf881023" aria-labelledby="orgf881023-heading">
+<div class="math-heading" id="orgf881023-heading">Remark 7 <span class="math-name">— Supremum versus maximum</span></div>
 <p>
 The supremum need not belong to the set. For instance, <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>sup</mi><mo>⁡</mo><mo stretchy="false">(</mo><mn>0</mn><mo separator="true">,</mo><mn>1</mn><mo stretchy="false">)</mo><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\sup(0,1)=1</annotation></semantics></math>, although <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo mathvariant="normal">∉</mo><mo stretchy="false">(</mo><mn>0</mn><mo separator="true">,</mo><mn>1</mn><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">1 \notin (0,1)</annotation></semantics></math>. This distinction is why an upper bound and a maximum are different notions.
 </p>
@@ -3157,24 +3157,24 @@ The supremum need not belong to the set. For instance, <math xmlns="http://www.w
 
 </div>
 </div>
-<div id="outline-container-orge038283" class="outline-2">
-<h2 id="orge038283">Cross-references</h2>
-<div class="outline-text-2" id="text-orge038283">
+<div id="outline-container-orga9b4076" class="outline-2">
+<h2 id="orga9b4076">Cross-references</h2>
+<div class="outline-text-2" id="text-orga9b4076">
 <div class="math-prose"><p>
-Automatic labels: <a class="math-ref" href="#org3e0ddb3">Definition 1</a>, <a class="math-ref" href="#org35e3817">Axiom 2</a>, <a class="math-ref" href="#org9653c4e">Lemma 3</a>, <a class="math-ref" href="#org668bd0d">Theorem 4</a>, <a class="math-ref" href="#org13635a6">Corollary 5</a>, <a class="math-ref" href="#org58c9049">Example 6</a>, and <a class="math-ref" href="#org8a17ec8">Remark 7</a>.
+Automatic labels: <a class="math-ref" href="#orgc99f816">Definition 1</a>, <a class="math-ref" href="#org0cd8f44">Axiom 2</a>, <a class="math-ref" href="#org376d899">Lemma 3</a>, <a class="math-ref" href="#org627925e">Theorem 4</a>, <a class="math-ref" href="#org193a1f3">Corollary 5</a>, <a class="math-ref" href="#orgbbcf668">Example 6</a>, and <a class="math-ref" href="#orgf881023">Remark 7</a>.
 </p>
 
 </div>
 <div class="math-prose"><p>
-Custom link text: <a class="math-ref" href="#org3e0ddb3">the definition of an upper bound</a>.
+Custom link text: <a class="math-ref" href="#orgc99f816">the definition of an upper bound</a>.
 </p>
 
 </div>
 </div>
 </div>
-<div id="outline-container-org42a49b4" class="outline-2">
-<h2 id="org42a49b4">Equations</h2>
-<div class="outline-text-2" id="text-org42a49b4">
+<div id="outline-container-org7d6c1d7" class="outline-2">
+<h2 id="org7d6c1d7">Equations</h2>
+<div class="outline-text-2" id="text-org7d6c1d7">
 <div class="math-prose"><p>
 An inline formula: <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>a</mi><mn>2</mn></msup><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup><mo>=</mo><msup><mi>c</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">a^2 + b^2 = c^2</annotation></semantics></math>. Another example: <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mrow><mi>lim</mi><mo>⁡</mo></mrow><mrow><mi>n</mi><mo>→</mo><mi mathvariant="normal">∞</mi></mrow></msub><mn>1</mn><mi mathvariant="normal">/</mi><mi>n</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\lim_{n \to \infty} 1/n = 0</annotation></semantics></math>.
 </p>
@@ -3207,9 +3207,9 @@ A multi-line calculation:
 </div>
 </div>
 </div>
-<div id="outline-container-org63090f5" class="outline-2">
-<h2 id="org63090f5">Table</h2>
-<div class="outline-text-2" id="text-org63090f5">
+<div id="outline-container-org1b17959" class="outline-2">
+<h2 id="org1b17959">Table</h2>
+<div class="outline-text-2" id="text-org1b17959">
 <div class="math-prose"><table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
 <caption class="t-above"><span class="table-number">Table 1:</span> Bounds and extrema of some subsets of the real numbers.</caption>
 
@@ -3263,9 +3263,9 @@ A multi-line calculation:
 </div>
 </div>
 </div>
-<div id="outline-container-orgcdcbdf8" class="outline-2">
-<h2 id="orgcdcbdf8">Basic formatting</h2>
-<div class="outline-text-2" id="text-orgcdcbdf8">
+<div id="outline-container-orgdfe45bd" class="outline-2">
+<h2 id="orgdfe45bd">Basic formatting</h2>
+<div class="outline-text-2" id="text-orgdfe45bd">
 <div class="math-prose"><p>
 This sentence contains <b>bold text</b>, <i>italic text</i>, and <code>inline code</code>.
 </p>
@@ -3286,26 +3286,26 @@ A mathematical statement and its proof should remain readable on both light and 
 </div>
 </div>
 </div>
-<div id="outline-container-org5e4add4" class="outline-2">
-<h2 id="org5e4add4">Proposition</h2>
-<div class="outline-text-2" id="text-org5e4add4">
-<section class="math-env math-proposition" id="org6096d20" aria-labelledby="org6096d20-heading">
-<div class="math-heading" id="org6096d20-heading">Proposition 8 <span class="math-name">— A simple implication</span></div>
+<div id="outline-container-org0cc3420" class="outline-2">
+<h2 id="org0cc3420">Proposition</h2>
+<div class="outline-text-2" id="text-org0cc3420">
+<section class="math-env math-proposition" id="orgbc5dbcf" aria-labelledby="orgbc5dbcf-heading">
+<div class="math-heading" id="orgbc5dbcf-heading">Proposition 8 <span class="math-name">— A simple implication</span></div>
 <p>
 Every nonempty finite subset of <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="double-struck">R</mi></mrow><annotation encoding="application/x-tex">\mathbb{R}</annotation></semantics></math> is bounded.
 </p>
 </section>
 
 <div class="math-prose"><p>
-Reference: <a class="math-ref" href="#org6096d20">Proposition 8</a>.
+Reference: <a class="math-ref" href="#orgbc5dbcf">Proposition 8</a>.
 </p>
 
 </div>
 </div>
 </div>
-<div id="outline-container-org243176e" class="outline-2">
-<h2 id="org243176e">Matrices</h2>
-<div class="outline-text-2" id="text-org243176e">
+<div id="outline-container-org2682f22" class="outline-2">
+<h2 id="org2682f22">Matrices</h2>
+<div class="outline-text-2" id="text-org2682f22">
 <div class="math-prose"><p>
 A two-by-two matrix with parentheses:
 </p>
@@ -3335,13 +3335,13 @@ a_{31} &amp; a_{32} &amp; a_{33}
 </div>
 </div>
 </div>
-<div id="outline-container-org3e86fa4" class="outline-2">
-<h2 id="org3e86fa4">Source code</h2>
-<div class="outline-text-2" id="text-org3e86fa4">
+<div id="outline-container-org9289115" class="outline-2">
+<h2 id="org9289115">Source code</h2>
+<div class="outline-text-2" id="text-org9289115">
 </div>
-<div id="outline-container-org06ac3c8" class="outline-3">
-<h3 id="org06ac3c8">Python</h3>
-<div class="outline-text-3" id="text-org06ac3c8">
+<div id="outline-container-orge60048e" class="outline-3">
+<h3 id="orge60048e">Python</h3>
+<div class="outline-text-3" id="text-orge60048e">
 <div class="math-prose"><div class="org-src-container">
 <pre class="src src-python"><code><span class="org-comment-delimiter"># </span><span class="org-comment">Return the squares of the first n integers.
 </span><span class="org-keyword">def</span> <span class="org-function-name">squares</span>(n):
@@ -3354,9 +3354,9 @@ a_{31} &amp; a_{32} &amp; a_{33}
 </div>
 </div>
 </div>
-<div id="outline-container-org04ed0b4" class="outline-3">
-<h3 id="org04ed0b4">Emacs Lisp</h3>
-<div class="outline-text-3" id="text-org04ed0b4">
+<div id="outline-container-org1603c03" class="outline-3">
+<h3 id="org1603c03">Emacs Lisp</h3>
+<div class="outline-text-3" id="text-org1603c03">
 <div class="math-prose"><div class="org-src-container">
 <pre class="src src-emacs-lisp"><code><span class="org-comment-delimiter">;; </span><span class="org-comment">Return the squares of the first n integers.
 </span>(<span class="org-keyword">defun</span> <span class="org-function-name">test-squares</span> (n)

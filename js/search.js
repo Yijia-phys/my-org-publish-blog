@@ -72,6 +72,8 @@
         new PagefindUI({
           element: '#pagefind-search',
           bundlePath: '/pagefind/',
+          showSubResults: true,
+          highlightParam: 'pagefind-highlight',
           showImages: false
         });
         uiCreated = true;
@@ -81,6 +83,14 @@
   }
 
   document.addEventListener('DOMContentLoaded', function () {
+    var content = document.getElementById('content');
+    if (content && new URLSearchParams(location.search).has('pagefind-highlight')) {
+      import('/pagefind/pagefind-highlight.js').then(function (module) {
+        new module.default({ markContext: content });
+      }).catch(function (error) {
+        console.warn('Search highlighting unavailable', error);
+      });
+    }
     var btn = document.querySelector('.nav-search');
     if (!btn) return;
     btn.addEventListener('click', function (e) {
