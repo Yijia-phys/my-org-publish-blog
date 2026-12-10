@@ -63,7 +63,10 @@
         }
       });
       document.addEventListener('keydown', function (e) {
-        if (e.key === 'Escape') closeModal();
+        if (e.key === 'Escape' && !modal.classList.contains('hidden')) {
+          e.preventDefault();
+          closeModal();
+        }
       });
     }
     loadAssets(function () {
@@ -87,6 +90,35 @@
     if (content && new URLSearchParams(location.search).has('pagefind-highlight')) {
       import('/pagefind/pagefind-highlight.js').then(function (module) {
         new module.default({ markContext: content });
+        var selector = 'mark.pagefind-highlight[data-markjs]';
+        if (!content.querySelector(selector)) return;
+        var clear = document.createElement('button');
+        clear.type = 'button';
+        clear.className = 'clear-highlights';
+        clear.textContent = 'Clear highlights';
+        clear.title = 'Clear highlights (Esc)';
+        clear.setAttribute('aria-keyshortcuts', 'Escape');
+        document.body.appendChild(clear);
+
+        function dismiss() {
+          content.querySelectorAll(selector).forEach(function (mark) {
+            mark.replaceWith(...mark.childNodes);
+          });
+          var url = new URL(location.href);
+          url.searchParams.delete('pagefind-highlight');
+          history.replaceState(history.state, '', url);
+          clear.remove();
+          document.removeEventListener('keydown', onEscape);
+        }
+
+        function onEscape(event) {
+          if (event.key === 'Escape' && !event.repeat && !event.defaultPrevented &&
+              !document.querySelector('.search-modal:not(.hidden), .site-drawer.open, dialog[open]')) {
+            dismiss();
+          }
+        }
+        clear.addEventListener('click', dismiss);
+        document.addEventListener('keydown', onEscape);
       }).catch(function (error) {
         console.warn('Search highlighting unavailable', error);
       });
