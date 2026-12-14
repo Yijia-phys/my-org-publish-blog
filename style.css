@@ -223,8 +223,7 @@ nav {
   background: var(--nav-bg);
 }
 
-/* Theme toggle: a plain 20px icon link like search/GitHub.
-   theme.js swaps the single SVG's content (icon = the state you'll switch to). */
+/* The theme icon shows the current preference. */
 
 .theme-toggle {
   margin-left: auto;
