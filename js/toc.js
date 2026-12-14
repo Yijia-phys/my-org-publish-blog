@@ -1,20 +1,53 @@
 (function () {
   'use strict';
+  function addCourseContents(container, indexLink) {
+    var details = document.createElement('details');
+    details.className = 'course-toc';
+    details.innerHTML = '<summary>All chapters</summary>';
+    var fallback = indexLink.cloneNode(true);
+    details.appendChild(fallback);
+    container.appendChild(details);
+
+    // Keep the chapter links and leave section navigation to the current page.
+    async function loadChapters() {
+      if (!details.open) return;
+      details.removeEventListener('toggle', loadChapters);
+      try {
+        var response = await fetch(indexLink.href);
+        if (!response.ok) throw new Error(response.statusText);
+        var page = new DOMParser().parseFromString(await response.text(), 'text/html');
+        var chapters = page.querySelector('.notes-chapters');
+        if (!chapters) return;
+        chapters.querySelectorAll('ul').forEach(function (sections) { sections.remove(); });
+        chapters.querySelectorAll('.notes-chapter-title').forEach(function (link) {
+          if (link.pathname === location.pathname) link.setAttribute('aria-current', 'page');
+        });
+        fallback.replaceWith(chapters);
+      } catch (error) {
+        // The direct course link remains available if the index cannot load.
+        details.addEventListener('toggle', loadChapters);
+      }
+    }
+    details.addEventListener('toggle', loadChapters);
+  }
+
   function init() {
     var toc = document.querySelector('#content #table-of-contents');
-    if (!toc || !toc.querySelector('a[href^="#"]') || document.querySelector('.toc-dock')) return;
+    var indexLink = document.querySelector('.notes-navigation a[href$="/index.html"]');
+    var list = toc && toc.querySelector('ul');
+    if ((!list && !indexLink) || document.querySelector('.toc-dock')) return;
     var dock = document.createElement('div');
     dock.className = 'toc-dock';
     dock.setAttribute('data-pagefind-ignore', '');
     dock.innerHTML = '<button type="button" class="math-settings-trigger" aria-label="Table of contents" aria-controls="floating-toc" aria-expanded="false"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13M3 6h1M3 12h1M3 18h1"/></svg></button><section class="math-settings toc-panel" id="floating-toc" aria-label="Table of contents" hidden><div class="math-settings-header"><strong>Contents</strong><button type="button" class="math-settings-close" aria-label="Close contents">×</button></div><div class="toc-links" role="navigation" aria-label="Article sections"></div></section>';
-    var list = toc.querySelector('ul');
-    if (!list) return;
-    var copy = list.cloneNode(true);
+    var links = dock.querySelector('.toc-links');
+    if (indexLink) addCourseContents(links, indexLink);
+    var copy = list ? list.cloneNode(true) : document.createElement('ul');
     copy.querySelectorAll('[id]').forEach(function (el) { el.removeAttribute('id'); });
     copy.removeAttribute('id');
-    dock.querySelector('.toc-links').appendChild(copy);
+    links.appendChild(copy);
     document.body.appendChild(dock);
-    toc.classList.add('toc-enhanced');
+    if (list) toc.classList.add('toc-enhanced');
     var button = dock.querySelector('.math-settings-trigger');
     var panel = dock.querySelector('.toc-panel');
     function open(value) {

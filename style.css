@@ -1482,6 +1482,11 @@ html {
 .has-math-reading .toc-dock { right: 66px; }
 .has-math-reading .toc-panel { right: -50px; }
 .toc-links { padding: 0 10px 12px; }
+.course-toc { border-bottom: 1px solid var(--hairline); margin-bottom: 6px; }
+.course-toc summary { padding: 10px 12px; cursor: pointer; color: var(--primary); font-size: 14px; font-weight: 600; }
+.course-toc .notes-chapters > li { margin: 0; }
+.course-toc .notes-chapter-title { padding-block: 6px; }
+.course-toc a[aria-current="page"] { color: var(--primary); background: var(--tint); }
 .toc-links ul { list-style: none; padding: 0; margin: 0; }
 .toc-links ul ul { padding-left: 14px; border-left: 1px solid var(--hairline); margin-left: 10px; }
 .toc-links a { display: block; padding: 10px 12px; font-size: 14px; line-height: 1.5; color: var(--text); text-decoration: none; border-radius: 6px; overflow-wrap: anywhere; }
