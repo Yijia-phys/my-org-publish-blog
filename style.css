@@ -164,12 +164,12 @@ a.math-ref { color: var(--primary); text-underline-offset: .18em; }
 
 :root {
   /* Core palette */
-    --primary:     #5a67d8;
+    --primary:     #4f5bc5;
     --background:  #f5f6fa;
     --fill:        #ffffff;
     --text:        #2d2d3a;
-    --link:        #63b3ed;
-    --muted:       #7a7f8b;
+    --link:        #316da4;
+    --muted:       #636978;
     --hairline:    #e7e8ee;
     --code-bg:     #f6f7f9;
     --nav-hover:   #fde68a;
