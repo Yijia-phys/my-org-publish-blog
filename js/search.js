@@ -28,49 +28,30 @@
   }
 
   function closeModal() {
-    if (modal) modal.classList.add('hidden');
+    modal.close();
     // Return focus to the button that opened the dialog.
     if (trigger) trigger.focus();
   }
 
   function openModal() {
     if (!modal) {
-      modal = document.createElement('div');
-      modal.className = 'search-modal hidden';
-      modal.setAttribute('role', 'dialog');
-      modal.setAttribute('aria-modal', 'true');
+      modal = document.createElement('dialog');
+      modal.className = 'search-modal';
       modal.setAttribute('aria-label', 'Search');
       modal.innerHTML = '<div class="search-modal-panel"><div id="pagefind-search"></div></div>';
       document.body.appendChild(modal);
       modal.addEventListener('click', function (e) {
         if (e.target === modal) closeModal();
       });
-      // Keep Tab focus inside the dialog while it is open.
-      modal.addEventListener('keydown', function (e) {
-        if (e.key !== 'Tab') return;
-        var focusables = modal.querySelectorAll(
-          'a[href], button:not([disabled]), input, [tabindex]:not([tabindex="-1"])'
-        );
-        if (!focusables.length) return;
-        var first = focusables[0];
-        var last = focusables[focusables.length - 1];
-        if (e.shiftKey && document.activeElement === first) {
-          e.preventDefault();
-          last.focus();
-        } else if (!e.shiftKey && document.activeElement === last) {
-          e.preventDefault();
-          first.focus();
-        }
-      });
-      document.addEventListener('keydown', function (e) {
-        if (e.key === 'Escape' && !modal.classList.contains('hidden')) {
-          e.preventDefault();
+      modal.addEventListener('keydown', function (event) {
+        if (event.key === 'Escape') {
+          event.preventDefault();
           closeModal();
         }
       });
     }
     loadAssets(function () {
-      modal.classList.remove('hidden');
+      modal.showModal();
       if (!uiCreated && window.PagefindUI) {
         new PagefindUI({
           element: '#pagefind-search',
@@ -113,7 +94,7 @@
 
         function onEscape(event) {
           if (event.key === 'Escape' && !event.repeat && !event.defaultPrevented &&
-              !document.querySelector('.search-modal:not(.hidden), .site-drawer.open, dialog[open]')) {
+              !document.querySelector('.site-drawer.open, .math-settings:not([hidden]), dialog[open]')) {
             dismiss();
           }
         }

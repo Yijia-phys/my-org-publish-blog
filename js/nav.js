@@ -26,12 +26,6 @@
         if (event.target.closest('a')) setOpen(false);
       });
 
-      document.addEventListener('keydown', function (event) {
-        if (event.key === 'Escape' && drawer.classList.contains('open')) {
-          setOpen(false);
-        }
-      });
-
       // If the window grows past the mobile breakpoint while open, reset
       // state so the drawer is clean next time it is needed.
       window.addEventListener('resize', function () {
@@ -39,6 +33,22 @@
           setOpen(false);
         }
       });
+    }
+  });
+
+  // Consume Escape before the search highlighter can clear the page.
+  document.addEventListener('keydown', function (event) {
+    if (event.key !== 'Escape' || event.repeat || event.defaultPrevented ||
+        document.querySelector('dialog[open]')) return;
+    var menu = document.querySelector('.nav-menu-btn[aria-expanded="true"]');
+    var close = document.querySelector('.math-settings:not([hidden]) .math-settings-close');
+    if (menu) {
+      event.preventDefault();
+      menu.click();
+      menu.focus();
+    } else if (close) {
+      event.preventDefault();
+      close.click();
     }
   });
 
