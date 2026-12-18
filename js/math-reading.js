@@ -104,6 +104,10 @@
       var target;
       try { target = document.getElementById(decodeURIComponent(hash.slice(1))); } catch (_) { return; }
       if (!target || !content.contains(target)) return;
+      revealContent(target);
+      requestAnimationFrame(function () { target.scrollIntoView({block: 'start'}); });
+    }
+    function revealContent(target) {
       if (target.closest('.math-prose') && !showContent.checked) {
         showContent.checked = true; apply(showContent);
       }
@@ -116,8 +120,8 @@
         }
         block = block.parentElement.closest('.math-proof, .math-examp');
       }
-      requestAnimationFrame(function () { target.scrollIntoView({block: 'start'}); });
     }
+    document.addEventListener('search-reveal', function (event) { revealContent(event.detail); });
     content.addEventListener('click', function (event) {
       var link = event.target.closest('a[href]');
       if (!link) return;
