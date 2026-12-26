@@ -3,9 +3,9 @@
   <channel>
     <title>Yijia&apos;s blog</title>
     <link>https://blog.yijialog.org/</link>
-    <description>Physics, mathematics and philosophy notes.</description>
+    <description>Posts on physics, mathematics, and computer science.</description>
     <atom:link href="https://blog.yijialog.org/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 18 Dec 2026 23:23:12 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 09:52:14 +0000</lastBuildDate>
     <generator>org-publish</generator>
     <item>
       <title>Linear Algebra Final Review</title>
