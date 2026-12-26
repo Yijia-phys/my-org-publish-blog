@@ -1,11 +1,18 @@
 (function () {
   'use strict';
-  function readingPosition(progress) {
+  function readingPosition(content, progress, resume) {
+    var key = 'chapter-positions-v1';
+    var path = location.pathname.replace(/\.html$/, '');
     var bar = document.createElement('div');
     bar.className = 'reading-progress';
     bar.setAttribute('role', 'progressbar');
     bar.setAttribute('aria-label', 'Reading progress');
-    var frame, observer;
+    var offer = document.createElement('button');
+    offer.type = 'button';
+    offer.className = 'resume-chapter';
+    offer.hidden = true;
+    offer.setAttribute('data-pagefind-ignore', '');
+    var frame, timer, observer;
 
     function range() {
       return Math.max(1, document.documentElement.scrollHeight - innerHeight);
@@ -22,6 +29,30 @@
     function update() {
       if (progress.checked && !frame) frame = requestAnimationFrame(paint);
     }
+    function read() {
+      try {
+        var data = JSON.parse(localStorage.getItem(key));
+        return data && typeof data === 'object' && !Array.isArray(data) ? data : {};
+      }
+      catch (_) { return {}; }
+    }
+    function save() {
+      clearTimeout(timer);
+      timer = null;
+      if (!resume || !resume.checked || offer.isConnected && scrollY < 150) return;
+      var positions = read();
+      var fraction = ratio();
+      if (scrollY < 150 || fraction >= 0.99) delete positions[path];
+      else positions[path] = fraction;
+      try { localStorage.setItem(key, JSON.stringify(positions)); } catch (_) {}
+    }
+    function onScroll() {
+      update();
+      if (resume && resume.checked) {
+        clearTimeout(timer);
+        timer = setTimeout(save, 350);
+      }
+    }
     function configure() {
       if (progress.checked) {
         if (!bar.isConnected) document.body.appendChild(bar);
@@ -36,10 +67,33 @@
         window.removeEventListener('resize', update);
         if (observer) observer.disconnect();
       }
-      window.removeEventListener('scroll', update);
-      if (progress.checked) {
-        window.addEventListener('scroll', update, {passive: true});
+      window.removeEventListener('scroll', onScroll);
+      if (progress.checked || (resume && resume.checked)) {
+        window.addEventListener('scroll', onScroll, {passive: true});
       }
+    }
+    if (resume) {
+      var fraction = read()[path];
+      if (resume.checked && Number.isFinite(fraction) && fraction > 0 && fraction < 1 &&
+          !location.hash && !new URLSearchParams(location.search).has('pagefind-highlight')) {
+        offer.textContent = 'Resume reading at ' + Math.round(fraction * 100) + '% →';
+        offer.hidden = false;
+        content.querySelector('h1.title').after(offer);
+        offer.addEventListener('click', function () {
+          offer.remove();
+          content.focus({preventScroll: true});
+          window.scrollTo({top: fraction * range(), behavior: 'instant'});
+        });
+      }
+      resume.addEventListener('change', function () {
+        if (resume.checked) save();
+        else {
+          offer.remove();
+          try { localStorage.removeItem(key); } catch (_) {}
+        }
+        configure();
+      });
+      window.addEventListener('pagehide', function () { if (timer) save(); });
     }
     progress.addEventListener('change', configure);
     configure();
@@ -51,6 +105,7 @@
     content.dataset.mathReadingReady = 'true';
     document.documentElement.classList.add('has-math-reading');
     var dock = document.createElement('div');
+    var chapter = !!document.querySelector('.notes-navigation');
     dock.className = 'math-reading-dock';
     dock.setAttribute('data-pagefind-ignore', '');
     dock.innerHTML = '<button type="button" class="math-settings-trigger" aria-label="Reading settings" aria-expanded="false" aria-controls="math-settings-panel"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 5v15M12 5C9 3 5 3 2 4v15c3-1 7-1 10 1 3-2 7-2 10-1V4c-3-1-7-1-10 1Z"/></svg></button>' +
@@ -65,6 +120,7 @@
       '<label><span>Enable return to reading<small>Return after following a reference</small></span><input type="checkbox" name="returnPosition" checked></label></div>' +
       '<div class="math-settings-group"><span class="math-settings-caption">READING PROGRESS</span>' +
       '<label><span>Show progress bar</span><input type="checkbox" name="progress"></label>' +
+      (chapter ? '<label><span>Remember chapter positions<small>Save on this device. Turn off to clear.</small></span><input type="checkbox" name="resume"></label>' : '') +
       '</div>' +
       '<p class="math-settings-note">Definitions and results stay visible.</p></section>';
     document.body.appendChild(dock);
@@ -88,7 +144,8 @@
     var storageKey = 'math-reading-preferences-v1';
     var controls = {content: showContent, proof: proofs, example: examples, folding: folding,
       returnPosition: panel.querySelector('[name="returnPosition"]'), progress: panel.querySelector('[name="progress"]')};
-    var preferences = {content: true, proof: true, example: true, folding: true, returnPosition: true, progress: false};
+    if (chapter) controls.resume = panel.querySelector('[name="resume"]');
+    var preferences = {content: true, proof: true, example: true, folding: true, returnPosition: true, progress: false, resume: false};
     try {
       var saved = JSON.parse(localStorage.getItem(storageKey));
       if (saved && typeof saved === 'object' && !Array.isArray(saved)) {
@@ -98,7 +155,7 @@
       }
     } catch (_) { /* Storage may be unavailable or contain invalid JSON. */ }
     Object.keys(controls).forEach(function (key) { controls[key].checked = preferences[key]; });
-    readingPosition(controls.progress);
+    readingPosition(content, controls.progress, controls.resume);
     var records = new Map();
     content.querySelectorAll('.math-proof, .math-examp').forEach(function (block) {
       var heading = block.querySelector(':scope > .math-heading');

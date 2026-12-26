@@ -1621,7 +1621,19 @@ mark.current-match { background: #ffb867; color: #21180e; outline: 2px solid var
   transform: scaleX(0);
   transform-origin: left;
 }
+.resume-chapter {
+  display: block;
+  margin: -1.25rem 0 1.5rem;
+  padding: .5rem .75rem;
+  border: 1px solid var(--hairline);
+  background: var(--fill);
+  color: var(--primary);
+  border-radius: 8px;
+  cursor: pointer;
+  font: 15px var(--font-sans);
+}
+.resume-chapter:hover { background: var(--tint); }
 @media print {
-  .copy-heading, .copy-status, .skip-link, .reading-progress,
+  .copy-heading, .copy-status, .skip-link, .reading-progress, .resume-chapter,
   .match-controls, .reading-return { display: none; }
 }
