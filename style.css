@@ -1535,6 +1535,38 @@ body:has(.reading-return:not([hidden])) .clear-highlights { bottom: calc(max(16p
 }
 .skip-link:focus { transform: none; }
 #content:focus { outline: none; }
+.copy-heading {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  margin-left: .25rem;
+  vertical-align: middle;
+  padding: 0;
+  border: none;
+  border-radius: 5px;
+  background: none;
+  color: var(--muted);
+  cursor: pointer;
+}
+@media (hover: hover) {
+  .copy-heading { opacity: 0; }
+  :is(h1,h2,h3,h4,h5,h6):hover .copy-heading, .copy-heading:focus { opacity: 1; }
+}
+.copy-heading:hover, .copy-heading:focus-visible { color: var(--primary); background: var(--tint); }
+.copy-status:not(:empty) {
+  position: fixed;
+  top: 16px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: .55rem 1rem;
+  border-radius: 8px;
+  color: var(--nav-text);
+  background: var(--nav-bg);
+  font: 14px var(--font-sans);
+  z-index: 195;
+}
 @media print {
-  .skip-link { display: none; }
+  .copy-heading, .copy-status, .skip-link { display: none; }
 }

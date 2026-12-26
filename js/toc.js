@@ -1,5 +1,37 @@
 (function () {
   'use strict';
+  function addHeadingLinks() {
+    var status = document.createElement('span');
+    status.className = 'copy-status';
+    status.setAttribute('role', 'status');
+    document.body.appendChild(status);
+    var timer;
+    document.querySelectorAll('#content :is(h1.title,h2[id],h3[id],h4[id],h5[id],h6[id])').forEach(function (heading) {
+      if (heading.closest('#table-of-contents')) return;
+      var button = document.createElement('button');
+      button.type = 'button';
+      button.className = 'copy-heading';
+      button.title = 'Copy link';
+      button.setAttribute('aria-label', 'Copy link to ' + heading.textContent.trim());
+      button.setAttribute('data-pagefind-ignore', '');
+      button.innerHTML = '<svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M10 13a5 5 0 0 0 7 .5l4-4a5 5 0 0 0-7-7l-2 2M14 11a5 5 0 0 0-7-.5l-4 4a5 5 0 0 0 7 7l2-2"/></svg>';
+      button.addEventListener('click', async function () {
+        var url = new URL(location.href);
+        url.searchParams.delete('pagefind-highlight');
+        url.hash = heading.id ? encodeURIComponent(heading.id) : '';
+        try {
+          await navigator.clipboard.writeText(url.href);
+          status.textContent = 'Link copied';
+          clearTimeout(timer);
+          timer = setTimeout(function () { status.textContent = ''; }, 1800);
+        } catch (_) {
+          window.prompt('Copy this link', url.href);
+        }
+      });
+      heading.appendChild(button);
+    });
+  }
+
   function addCourseContents(container, indexLink) {
     var details = document.createElement('details');
     details.className = 'course-toc';
@@ -32,6 +64,7 @@
   }
 
   function init() {
+    addHeadingLinks();
     var toc = document.querySelector('#content #table-of-contents');
     var indexLink = document.querySelector('.notes-navigation a[href$="/index.html"]');
     var list = toc && toc.querySelector('ul');
