@@ -1,5 +1,50 @@
 (function () {
   'use strict';
+  function readingPosition(progress) {
+    var bar = document.createElement('div');
+    bar.className = 'reading-progress';
+    bar.setAttribute('role', 'progressbar');
+    bar.setAttribute('aria-label', 'Reading progress');
+    var frame, observer;
+
+    function range() {
+      return Math.max(1, document.documentElement.scrollHeight - innerHeight);
+    }
+    function ratio() {
+      return Math.min(1, Math.max(0, scrollY / range()));
+    }
+    function paint() {
+      frame = null;
+      var fraction = ratio();
+      bar.style.transform = 'scaleX(' + fraction + ')';
+      bar.setAttribute('aria-valuenow', Math.round(fraction * 100));
+    }
+    function update() {
+      if (progress.checked && !frame) frame = requestAnimationFrame(paint);
+    }
+    function configure() {
+      if (progress.checked) {
+        if (!bar.isConnected) document.body.appendChild(bar);
+        window.addEventListener('resize', update);
+        if (window.ResizeObserver) {
+          if (!observer) observer = new ResizeObserver(update);
+          observer.observe(document.body);
+        }
+        update();
+      } else {
+        bar.remove();
+        window.removeEventListener('resize', update);
+        if (observer) observer.disconnect();
+      }
+      window.removeEventListener('scroll', update);
+      if (progress.checked) {
+        window.addEventListener('scroll', update, {passive: true});
+      }
+    }
+    progress.addEventListener('change', configure);
+    configure();
+  }
+
   function init() {
     var content = document.getElementById('content');
     if (!content || (!content.querySelector('.math-env') && !/^\/(posts|notes)\//.test(location.pathname)) || content.dataset.mathReadingReady) return;
@@ -18,6 +63,9 @@
       '<div class="math-settings-group"><span class="math-settings-caption">INTERACTION</span>' +
       '<label><span>Enable individual folding<small>Fold proofs and examples by title</small></span><input type="checkbox" name="folding" checked></label>' +
       '<label><span>Enable return to reading<small>Return after following a reference</small></span><input type="checkbox" name="returnPosition" checked></label></div>' +
+      '<div class="math-settings-group"><span class="math-settings-caption">READING PROGRESS</span>' +
+      '<label><span>Show progress bar</span><input type="checkbox" name="progress"></label>' +
+      '</div>' +
       '<p class="math-settings-note">Definitions and results stay visible.</p></section>';
     document.body.appendChild(dock);
     var panel = dock.querySelector('.math-settings');
@@ -38,8 +86,9 @@
     var examples = panel.querySelector('[name="example"]');
     var folding = panel.querySelector('[name="folding"]');
     var storageKey = 'math-reading-preferences-v1';
-    var controls = {content: showContent, proof: proofs, example: examples, folding: folding, returnPosition: panel.querySelector('[name="returnPosition"]')};
-    var preferences = {content: true, proof: true, example: true, folding: true, returnPosition: true};
+    var controls = {content: showContent, proof: proofs, example: examples, folding: folding,
+      returnPosition: panel.querySelector('[name="returnPosition"]'), progress: panel.querySelector('[name="progress"]')};
+    var preferences = {content: true, proof: true, example: true, folding: true, returnPosition: true, progress: false};
     try {
       var saved = JSON.parse(localStorage.getItem(storageKey));
       if (saved && typeof saved === 'object' && !Array.isArray(saved)) {
@@ -49,6 +98,7 @@
       }
     } catch (_) { /* Storage may be unavailable or contain invalid JSON. */ }
     Object.keys(controls).forEach(function (key) { controls[key].checked = preferences[key]; });
+    readingPosition(controls.progress);
     var records = new Map();
     content.querySelectorAll('.math-proof, .math-examp').forEach(function (block) {
       var heading = block.querySelector(':scope > .math-heading');

@@ -1,5 +1,5 @@
 /* Mathematical environments: shared by articles and notes. */
-/* Fixed reading tools; no scroll handlers or layout measurements. */
+/* Fixed reading tools. */
 .math-reading-dock { position: fixed; bottom: max(16px, env(safe-area-inset-bottom)); right: 16px; z-index: 190; font-family: var(--font-sans); color: var(--text); }
 .math-settings-trigger { display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; border: 1px solid var(--hairline); border-radius: 10px; background: var(--fill); color: var(--primary); cursor: pointer; box-shadow: 0 2px 8px var(--tint); }
 .math-settings-trigger:hover, .math-settings-trigger[aria-expanded="true"] { background: var(--tint); }
@@ -1609,7 +1609,19 @@ mark.current-match { background: #ffb867; color: #21180e; outline: 2px solid var
 @media (max-width: 500px) {
   #content .home-updates li { grid-template-columns: 1fr; margin: 1rem 0; }
 }
+.reading-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 3px;
+  width: 100%;
+  z-index: 189;
+  background: var(--primary);
+  pointer-events: none;
+  transform: scaleX(0);
+  transform-origin: left;
+}
 @media print {
-  .copy-heading, .copy-status, .skip-link,
+  .copy-heading, .copy-status, .skip-link, .reading-progress,
   .match-controls, .reading-return { display: none; }
 }
