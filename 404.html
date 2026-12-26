@@ -182,7 +182,8 @@
 <body data-pagefind-ignore="all">
 
 <!-- Nav: keep in sync with my/site-nav in publish.el. -->
-<nav>
+<a class="skip-link" href="#error-content" data-pagefind-ignore>Skip to content</a>
+<nav aria-label="Main navigation">
   <button type='button' class='nav-menu-btn' aria-label='Menu' aria-expanded='false' aria-controls='site-drawer'>
     <svg width='22' height='22' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' aria-hidden='true'>
       <line x1='3.5' y1='6' x2='20.5' y2='6'/>
@@ -229,7 +230,7 @@
 </nav>
 <div id='drawer-backdrop' class='drawer-backdrop'></div>
 
-<div class="error-wrap">
+<div class="error-wrap" id="error-content" role="main" aria-label="Main content" tabindex="-1">
   <div class="error-card">
 
     <div class="pendulum-wrap">
