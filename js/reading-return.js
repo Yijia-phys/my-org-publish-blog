@@ -65,6 +65,22 @@
         history.replaceState(history.state, '', record.from); restore();
       } else location.assign(record.from);
     });
+    document.addEventListener('search-highlights-cleared', function (event) {
+      var record = read();
+      if (!valid(record) || record.to !== event.detail) return;
+      var from = new URL(record.from);
+      var to = new URL(record.to);
+      // A fragment link inherits the page query. Keep both ends in sync
+      // with replaceState so returning stays on the page without highlights.
+      if (from.pathname === to.pathname && from.search === to.search) {
+        from.search = location.search;
+        record.from = from.href;
+        record.link = location.href;
+      }
+      record.to = location.href;
+      write(record);
+      refresh();
+    });
     document.addEventListener('reading-return-preference', function (event) {
       enabled = event.detail; if (!enabled) write(null); refresh();
     });

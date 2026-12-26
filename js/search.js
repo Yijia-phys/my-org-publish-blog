@@ -163,9 +163,11 @@
           content.querySelectorAll(selector).forEach(function (mark) {
             mark.replaceWith(...mark.childNodes);
           });
-          var url = new URL(location.href);
+          var previousUrl = location.href;
+          var url = new URL(previousUrl);
           url.searchParams.delete('pagefind-highlight');
           history.replaceState(history.state, '', url);
+          document.dispatchEvent(new CustomEvent('search-highlights-cleared', {detail: previousUrl}));
           clear.remove();
           document.removeEventListener('keydown', onEscape);
         }
