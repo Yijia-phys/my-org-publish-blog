@@ -1567,6 +1567,22 @@ body:has(.reading-return:not([hidden])) .clear-highlights { bottom: calc(max(16p
   font: 14px var(--font-sans);
   z-index: 195;
 }
+
+.home-updates { margin: 2.5rem 0; border-top: 1px solid var(--hairline); }
+#content .home-updates h2 { margin: 1.6rem 0 .8rem; }
+#content .home-updates ul { padding: 0; margin: 0; list-style: none; }
+#content .home-updates li {
+  display: grid;
+  grid-template-columns: 7rem 1fr;
+  align-items: baseline;
+  line-height: 1.45;
+  margin: .65rem 0;
+}
+.home-updates small, .home-updates time { display: block; font: .9rem/1.55 var(--font-sans); color: var(--muted); }
+.home-updates time { font-variant-numeric: tabular-nums; }
+@media (max-width: 500px) {
+  #content .home-updates li { grid-template-columns: 1fr; margin: 1rem 0; }
+}
 @media print {
   .copy-heading, .copy-status, .skip-link { display: none; }
 }
