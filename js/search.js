@@ -23,6 +23,34 @@
     return result;
   }
 
+  var counter;
+  function matches() {
+    var content = document.getElementById('content');
+    // Each foldable block has two labels, only one of which is displayed.
+    var hiddenLabel = content.classList.contains('math-no-folding') ? '.math-fold-toggle' : '.math-fold-label';
+    return Array.from(content.querySelectorAll(selector)).filter(function (mark) {
+      return !mark.closest('#table-of-contents, .notes-navigation, .katex-mathml, ' + hiddenLabel);
+    });
+  }
+
+  function showMatch(marks, target) {
+    if (!target) return;
+    var previous = document.querySelector('mark.current-match');
+    if (previous) previous.classList.remove('current-match');
+    target.classList.add('current-match');
+    counter.textContent = (marks.indexOf(target) + 1) + ' / ' + marks.length;
+    document.dispatchEvent(new CustomEvent('search-reveal', {detail: target}));
+    target.scrollIntoView({block: 'center', behavior: 'instant'});
+  }
+
+  function stepMatch(direction) {
+    var marks = matches();
+    if (!marks.length) return;
+    var index = marks.findIndex(function (mark) { return mark.classList.contains('current-match'); });
+    if (index < 0 && direction < 0) index = 0;
+    showMatch(marks, marks[(index + direction + marks.length) % marks.length]);
+  }
+
   function jumpToMatch() {
     var content = document.getElementById('content');
     if (!content) return;
@@ -35,17 +63,12 @@
       if (!heading || !root.contains(heading) || !heading.matches('h2,h3,h4,h5,h6')) return;
       root = heading.parentElement;
     }
-    // Reading mode keeps two copies of each foldable heading, one hidden.
-    var hiddenLabel = content.classList.contains('math-no-folding') ? '.math-fold-toggle' : '.math-fold-label';
-    var marks = Array.from(root.querySelectorAll(selector)).filter(function (mark) {
-      return !mark.closest('#table-of-contents, .notes-navigation, .katex-mathml, ' + hiddenLabel);
-    });
+    var all = matches();
+    var marks = all.filter(function (mark) { return root.contains(mark); });
     var term = new URLSearchParams(location.search).get('pagefind-highlight');
     var target = numberedLabel.test(term) && marks.find(function (m) { return m.closest('.math-heading'); });
     target = target || marks.find(function (m) { return !m.closest('.title'); }) || marks[0];
-    if (!target) return;
-    document.dispatchEvent(new CustomEvent('search-reveal', {detail: target}));
-    target.scrollIntoView({block: 'center', behavior: 'instant'});
+    showMatch(all, target);
   }
 
   function loadAssets(cb) {
@@ -132,9 +155,13 @@
     if (content && new URLSearchParams(location.search).has('pagefind-highlight')) {
       import('/pagefind/pagefind-highlight.js').then(function (module) {
         var term = new URLSearchParams(location.search).get('pagefind-highlight');
-        var options = {markContext: content};
+        var options = {markContext: content, markOptions: {
+          className: 'pagefind-highlight',
+          exclude: ['[data-pagefind-ignore]', '[data-pagefind-ignore] *', '.katex-mathml *',
+                    '#table-of-contents *', '.notes-navigation *']
+        }};
         if (numberedLabel.test(term)) {
-          options.markOptions = {className: 'pagefind-highlight', accuracy: 'exactly'};
+          options.markOptions.accuracy = 'exactly';
         }
         new module.default(options);
         if (!content.querySelector(selector)) return;
@@ -151,13 +178,24 @@
           if (document.readyState === 'complete') position();
           else window.addEventListener('load', position, {once: true});
         }
-        var clear = document.createElement('button');
-        clear.type = 'button';
-        clear.className = 'clear-highlights';
-        clear.textContent = 'Clear highlights';
-        clear.title = 'Clear highlights (Esc)';
+        var bar = document.createElement('div');
+        bar.className = 'match-controls';
+        bar.setAttribute('role', 'group');
+        bar.setAttribute('aria-label', 'Search matches on this page');
+        bar.innerHTML = '<button type="button" aria-label="Previous match" title="Previous match">↑</button>' +
+          '<span role="status"></span>' +
+          '<button type="button" aria-label="Next match" title="Next match">↓</button>' +
+          '<button type="button" class="clear-highlights" aria-label="Clear highlights" title="Clear highlights (Esc)">×</button>';
+        var buttons = bar.querySelectorAll('button');
+        counter = bar.querySelector('span');
+        var count = matches().length;
+        counter.textContent = count + (count === 1 ? ' match' : ' matches');
+        buttons[0].disabled = buttons[1].disabled = count < 2;
+        buttons[0].addEventListener('click', function () { stepMatch(-1); });
+        buttons[1].addEventListener('click', function () { stepMatch(1); });
+        var clear = buttons[2];
         clear.setAttribute('aria-keyshortcuts', 'Escape');
-        document.body.appendChild(clear);
+        document.body.appendChild(bar);
 
         function dismiss() {
           content.querySelectorAll(selector).forEach(function (mark) {
@@ -168,7 +206,8 @@
           url.searchParams.delete('pagefind-highlight');
           history.replaceState(history.state, '', url);
           document.dispatchEvent(new CustomEvent('search-highlights-cleared', {detail: previousUrl}));
-          clear.remove();
+          if (bar.contains(document.activeElement)) content.focus({preventScroll: true});
+          bar.remove();
           document.removeEventListener('keydown', onEscape);
         }
 
